@@ -1,0 +1,3003 @@
+# Database MUFRADATI: 500 entri frasa kosakata (125 per kategori).
+# Catatan: sebagian entri gabungan adalah frasa deskriptif untuk latihan kosakata.
+mufradat:
+- nomor: 1
+  kategori: buah
+  indonesia: Apel
+  arab: تُفَّاحٌ
+  transliterasi: tuffāḥ
+  arti: Apel
+- nomor: 2
+  kategori: buah
+  indonesia: Pisang
+  arab: مَوْزٌ
+  transliterasi: mawz
+  arti: Pisang
+- nomor: 3
+  kategori: buah
+  indonesia: Anggur
+  arab: عِنَبٌ
+  transliterasi: ‘inab
+  arti: Anggur
+- nomor: 4
+  kategori: buah
+  indonesia: Jeruk
+  arab: بُرْتُقَالٌ
+  transliterasi: burtuqāl
+  arti: Jeruk
+- nomor: 5
+  kategori: buah
+  indonesia: Mangga
+  arab: مَانْجُو
+  transliterasi: mānjū
+  arti: Mangga
+- nomor: 6
+  kategori: buah
+  indonesia: Pepaya
+  arab: بَابَايَا
+  transliterasi: bābāyā
+  arti: Pepaya
+- nomor: 7
+  kategori: buah
+  indonesia: Nanas
+  arab: أَنَانَاسٌ
+  transliterasi: anānās
+  arti: Nanas
+- nomor: 8
+  kategori: buah
+  indonesia: Semangka
+  arab: بِطِّيخٌ
+  transliterasi: biṭṭīkh
+  arti: Semangka
+- nomor: 9
+  kategori: buah
+  indonesia: Melon
+  arab: شَمَّامٌ
+  transliterasi: syammām
+  arti: Melon
+- nomor: 10
+  kategori: buah
+  indonesia: Jambu Biji
+  arab: جَوَّافَةٌ
+  transliterasi: jawwāfah
+  arti: Jambu Biji
+- nomor: 11
+  kategori: buah
+  indonesia: Pir
+  arab: إِجَّاصٌ
+  transliterasi: ijjāṣ
+  arti: Pir
+- nomor: 12
+  kategori: buah
+  indonesia: Persik
+  arab: خَوْخٌ
+  transliterasi: khawkh
+  arti: Persik
+- nomor: 13
+  kategori: buah
+  indonesia: Plum
+  arab: بَرْقُوقٌ
+  transliterasi: barqūq
+  arti: Plum
+- nomor: 14
+  kategori: buah
+  indonesia: Aprikot
+  arab: مِشْمِشٌ
+  transliterasi: mishmish
+  arti: Aprikot
+- nomor: 15
+  kategori: buah
+  indonesia: Ceri
+  arab: كَرَزٌ
+  transliterasi: karaz
+  arti: Ceri
+- nomor: 16
+  kategori: buah
+  indonesia: Stroberi
+  arab: فَرَاوِلَةٌ
+  transliterasi: farāwilah
+  arti: Stroberi
+- nomor: 17
+  kategori: buah
+  indonesia: Leci
+  arab: لِيتْشِي
+  transliterasi: lītshī
+  arti: Leci
+- nomor: 18
+  kategori: buah
+  indonesia: Kiwi
+  arab: كِيوِي
+  transliterasi: kīwī
+  arti: Kiwi
+- nomor: 19
+  kategori: buah
+  indonesia: Delima
+  arab: رُمَّانٌ
+  transliterasi: rummān
+  arti: Delima
+- nomor: 20
+  kategori: buah
+  indonesia: Kurma
+  arab: تَمْرٌ
+  transliterasi: tamr
+  arti: Kurma
+- nomor: 21
+  kategori: buah
+  indonesia: Tin
+  arab: تِينٌ
+  transliterasi: tīn
+  arti: Tin
+- nomor: 22
+  kategori: buah
+  indonesia: Zaitun
+  arab: زَيْتُونٌ
+  transliterasi: zaytūn
+  arti: Zaitun
+- nomor: 23
+  kategori: buah
+  indonesia: Kelapa
+  arab: جَوْزُ الْهِنْدِ
+  transliterasi: jawz al-hind
+  arti: Kelapa
+- nomor: 24
+  kategori: buah
+  indonesia: Alpukat
+  arab: أَفُوكَادُو
+  transliterasi: afūkādū
+  arti: Alpukat
+- nomor: 25
+  kategori: buah
+  indonesia: Salak
+  arab: سَلَاك
+  transliterasi: salāk
+  arti: Salak
+- nomor: 26
+  kategori: buah
+  indonesia: Apel (merah)
+  arab: تُفَّاحٌ أَحْمَرُ
+  transliterasi: tuffāḥ aḥmar
+  arti: Apel merah
+- nomor: 27
+  kategori: buah
+  indonesia: Pisang (merah)
+  arab: مَوْزٌ أَحْمَرُ
+  transliterasi: mawz aḥmar
+  arti: Pisang merah
+- nomor: 28
+  kategori: buah
+  indonesia: Anggur (merah)
+  arab: عِنَبٌ أَحْمَرُ
+  transliterasi: ‘inab aḥmar
+  arti: Anggur merah
+- nomor: 29
+  kategori: buah
+  indonesia: Jeruk (merah)
+  arab: بُرْتُقَالٌ أَحْمَرُ
+  transliterasi: burtuqāl aḥmar
+  arti: Jeruk merah
+- nomor: 30
+  kategori: buah
+  indonesia: Mangga (merah)
+  arab: مَانْجُو أَحْمَرُ
+  transliterasi: mānjū aḥmar
+  arti: Mangga merah
+- nomor: 31
+  kategori: buah
+  indonesia: Pepaya (merah)
+  arab: بَابَايَا أَحْمَرُ
+  transliterasi: bābāyā aḥmar
+  arti: Pepaya merah
+- nomor: 32
+  kategori: buah
+  indonesia: Nanas (merah)
+  arab: أَنَانَاسٌ أَحْمَرُ
+  transliterasi: anānās aḥmar
+  arti: Nanas merah
+- nomor: 33
+  kategori: buah
+  indonesia: Semangka (merah)
+  arab: بِطِّيخٌ أَحْمَرُ
+  transliterasi: biṭṭīkh aḥmar
+  arti: Semangka merah
+- nomor: 34
+  kategori: buah
+  indonesia: Melon (merah)
+  arab: شَمَّامٌ أَحْمَرُ
+  transliterasi: syammām aḥmar
+  arti: Melon merah
+- nomor: 35
+  kategori: buah
+  indonesia: Jambu Biji (merah)
+  arab: جَوَّافَةٌ أَحْمَرُ
+  transliterasi: jawwāfah aḥmar
+  arti: Jambu Biji merah
+- nomor: 36
+  kategori: buah
+  indonesia: Pir (merah)
+  arab: إِجَّاصٌ أَحْمَرُ
+  transliterasi: ijjāṣ aḥmar
+  arti: Pir merah
+- nomor: 37
+  kategori: buah
+  indonesia: Persik (merah)
+  arab: خَوْخٌ أَحْمَرُ
+  transliterasi: khawkh aḥmar
+  arti: Persik merah
+- nomor: 38
+  kategori: buah
+  indonesia: Plum (merah)
+  arab: بَرْقُوقٌ أَحْمَرُ
+  transliterasi: barqūq aḥmar
+  arti: Plum merah
+- nomor: 39
+  kategori: buah
+  indonesia: Aprikot (merah)
+  arab: مِشْمِشٌ أَحْمَرُ
+  transliterasi: mishmish aḥmar
+  arti: Aprikot merah
+- nomor: 40
+  kategori: buah
+  indonesia: Ceri (merah)
+  arab: كَرَزٌ أَحْمَرُ
+  transliterasi: karaz aḥmar
+  arti: Ceri merah
+- nomor: 41
+  kategori: buah
+  indonesia: Stroberi (merah)
+  arab: فَرَاوِلَةٌ أَحْمَرُ
+  transliterasi: farāwilah aḥmar
+  arti: Stroberi merah
+- nomor: 42
+  kategori: buah
+  indonesia: Leci (merah)
+  arab: لِيتْشِي أَحْمَرُ
+  transliterasi: lītshī aḥmar
+  arti: Leci merah
+- nomor: 43
+  kategori: buah
+  indonesia: Kiwi (merah)
+  arab: كِيوِي أَحْمَرُ
+  transliterasi: kīwī aḥmar
+  arti: Kiwi merah
+- nomor: 44
+  kategori: buah
+  indonesia: Delima (merah)
+  arab: رُمَّانٌ أَحْمَرُ
+  transliterasi: rummān aḥmar
+  arti: Delima merah
+- nomor: 45
+  kategori: buah
+  indonesia: Kurma (merah)
+  arab: تَمْرٌ أَحْمَرُ
+  transliterasi: tamr aḥmar
+  arti: Kurma merah
+- nomor: 46
+  kategori: buah
+  indonesia: Tin (merah)
+  arab: تِينٌ أَحْمَرُ
+  transliterasi: tīn aḥmar
+  arti: Tin merah
+- nomor: 47
+  kategori: buah
+  indonesia: Zaitun (merah)
+  arab: زَيْتُونٌ أَحْمَرُ
+  transliterasi: zaytūn aḥmar
+  arti: Zaitun merah
+- nomor: 48
+  kategori: buah
+  indonesia: Kelapa (merah)
+  arab: جَوْزُ الْهِنْدِ أَحْمَرُ
+  transliterasi: jawz al-hind aḥmar
+  arti: Kelapa merah
+- nomor: 49
+  kategori: buah
+  indonesia: Alpukat (merah)
+  arab: أَفُوكَادُو أَحْمَرُ
+  transliterasi: afūkādū aḥmar
+  arti: Alpukat merah
+- nomor: 50
+  kategori: buah
+  indonesia: Salak (merah)
+  arab: سَلَاك أَحْمَرُ
+  transliterasi: salāk aḥmar
+  arti: Salak merah
+- nomor: 51
+  kategori: buah
+  indonesia: Apel (hijau)
+  arab: تُفَّاحٌ أَخْضَرُ
+  transliterasi: tuffāḥ akhḍar
+  arti: Apel hijau
+- nomor: 52
+  kategori: buah
+  indonesia: Pisang (hijau)
+  arab: مَوْزٌ أَخْضَرُ
+  transliterasi: mawz akhḍar
+  arti: Pisang hijau
+- nomor: 53
+  kategori: buah
+  indonesia: Anggur (hijau)
+  arab: عِنَبٌ أَخْضَرُ
+  transliterasi: ‘inab akhḍar
+  arti: Anggur hijau
+- nomor: 54
+  kategori: buah
+  indonesia: Jeruk (hijau)
+  arab: بُرْتُقَالٌ أَخْضَرُ
+  transliterasi: burtuqāl akhḍar
+  arti: Jeruk hijau
+- nomor: 55
+  kategori: buah
+  indonesia: Mangga (hijau)
+  arab: مَانْجُو أَخْضَرُ
+  transliterasi: mānjū akhḍar
+  arti: Mangga hijau
+- nomor: 56
+  kategori: buah
+  indonesia: Pepaya (hijau)
+  arab: بَابَايَا أَخْضَرُ
+  transliterasi: bābāyā akhḍar
+  arti: Pepaya hijau
+- nomor: 57
+  kategori: buah
+  indonesia: Nanas (hijau)
+  arab: أَنَانَاسٌ أَخْضَرُ
+  transliterasi: anānās akhḍar
+  arti: Nanas hijau
+- nomor: 58
+  kategori: buah
+  indonesia: Semangka (hijau)
+  arab: بِطِّيخٌ أَخْضَرُ
+  transliterasi: biṭṭīkh akhḍar
+  arti: Semangka hijau
+- nomor: 59
+  kategori: buah
+  indonesia: Melon (hijau)
+  arab: شَمَّامٌ أَخْضَرُ
+  transliterasi: syammām akhḍar
+  arti: Melon hijau
+- nomor: 60
+  kategori: buah
+  indonesia: Jambu Biji (hijau)
+  arab: جَوَّافَةٌ أَخْضَرُ
+  transliterasi: jawwāfah akhḍar
+  arti: Jambu Biji hijau
+- nomor: 61
+  kategori: buah
+  indonesia: Pir (hijau)
+  arab: إِجَّاصٌ أَخْضَرُ
+  transliterasi: ijjāṣ akhḍar
+  arti: Pir hijau
+- nomor: 62
+  kategori: buah
+  indonesia: Persik (hijau)
+  arab: خَوْخٌ أَخْضَرُ
+  transliterasi: khawkh akhḍar
+  arti: Persik hijau
+- nomor: 63
+  kategori: buah
+  indonesia: Plum (hijau)
+  arab: بَرْقُوقٌ أَخْضَرُ
+  transliterasi: barqūq akhḍar
+  arti: Plum hijau
+- nomor: 64
+  kategori: buah
+  indonesia: Aprikot (hijau)
+  arab: مِشْمِشٌ أَخْضَرُ
+  transliterasi: mishmish akhḍar
+  arti: Aprikot hijau
+- nomor: 65
+  kategori: buah
+  indonesia: Ceri (hijau)
+  arab: كَرَزٌ أَخْضَرُ
+  transliterasi: karaz akhḍar
+  arti: Ceri hijau
+- nomor: 66
+  kategori: buah
+  indonesia: Stroberi (hijau)
+  arab: فَرَاوِلَةٌ أَخْضَرُ
+  transliterasi: farāwilah akhḍar
+  arti: Stroberi hijau
+- nomor: 67
+  kategori: buah
+  indonesia: Leci (hijau)
+  arab: لِيتْشِي أَخْضَرُ
+  transliterasi: lītshī akhḍar
+  arti: Leci hijau
+- nomor: 68
+  kategori: buah
+  indonesia: Kiwi (hijau)
+  arab: كِيوِي أَخْضَرُ
+  transliterasi: kīwī akhḍar
+  arti: Kiwi hijau
+- nomor: 69
+  kategori: buah
+  indonesia: Delima (hijau)
+  arab: رُمَّانٌ أَخْضَرُ
+  transliterasi: rummān akhḍar
+  arti: Delima hijau
+- nomor: 70
+  kategori: buah
+  indonesia: Kurma (hijau)
+  arab: تَمْرٌ أَخْضَرُ
+  transliterasi: tamr akhḍar
+  arti: Kurma hijau
+- nomor: 71
+  kategori: buah
+  indonesia: Tin (hijau)
+  arab: تِينٌ أَخْضَرُ
+  transliterasi: tīn akhḍar
+  arti: Tin hijau
+- nomor: 72
+  kategori: buah
+  indonesia: Zaitun (hijau)
+  arab: زَيْتُونٌ أَخْضَرُ
+  transliterasi: zaytūn akhḍar
+  arti: Zaitun hijau
+- nomor: 73
+  kategori: buah
+  indonesia: Kelapa (hijau)
+  arab: جَوْزُ الْهِنْدِ أَخْضَرُ
+  transliterasi: jawz al-hind akhḍar
+  arti: Kelapa hijau
+- nomor: 74
+  kategori: buah
+  indonesia: Alpukat (hijau)
+  arab: أَفُوكَادُو أَخْضَرُ
+  transliterasi: afūkādū akhḍar
+  arti: Alpukat hijau
+- nomor: 75
+  kategori: buah
+  indonesia: Salak (hijau)
+  arab: سَلَاك أَخْضَرُ
+  transliterasi: salāk akhḍar
+  arti: Salak hijau
+- nomor: 76
+  kategori: buah
+  indonesia: Apel (kuning)
+  arab: تُفَّاحٌ أَصْفَرُ
+  transliterasi: tuffāḥ aṣfar
+  arti: Apel kuning
+- nomor: 77
+  kategori: buah
+  indonesia: Pisang (kuning)
+  arab: مَوْزٌ أَصْفَرُ
+  transliterasi: mawz aṣfar
+  arti: Pisang kuning
+- nomor: 78
+  kategori: buah
+  indonesia: Anggur (kuning)
+  arab: عِنَبٌ أَصْفَرُ
+  transliterasi: ‘inab aṣfar
+  arti: Anggur kuning
+- nomor: 79
+  kategori: buah
+  indonesia: Jeruk (kuning)
+  arab: بُرْتُقَالٌ أَصْفَرُ
+  transliterasi: burtuqāl aṣfar
+  arti: Jeruk kuning
+- nomor: 80
+  kategori: buah
+  indonesia: Mangga (kuning)
+  arab: مَانْجُو أَصْفَرُ
+  transliterasi: mānjū aṣfar
+  arti: Mangga kuning
+- nomor: 81
+  kategori: buah
+  indonesia: Pepaya (kuning)
+  arab: بَابَايَا أَصْفَرُ
+  transliterasi: bābāyā aṣfar
+  arti: Pepaya kuning
+- nomor: 82
+  kategori: buah
+  indonesia: Nanas (kuning)
+  arab: أَنَانَاسٌ أَصْفَرُ
+  transliterasi: anānās aṣfar
+  arti: Nanas kuning
+- nomor: 83
+  kategori: buah
+  indonesia: Semangka (kuning)
+  arab: بِطِّيخٌ أَصْفَرُ
+  transliterasi: biṭṭīkh aṣfar
+  arti: Semangka kuning
+- nomor: 84
+  kategori: buah
+  indonesia: Melon (kuning)
+  arab: شَمَّامٌ أَصْفَرُ
+  transliterasi: syammām aṣfar
+  arti: Melon kuning
+- nomor: 85
+  kategori: buah
+  indonesia: Jambu Biji (kuning)
+  arab: جَوَّافَةٌ أَصْفَرُ
+  transliterasi: jawwāfah aṣfar
+  arti: Jambu Biji kuning
+- nomor: 86
+  kategori: buah
+  indonesia: Pir (kuning)
+  arab: إِجَّاصٌ أَصْفَرُ
+  transliterasi: ijjāṣ aṣfar
+  arti: Pir kuning
+- nomor: 87
+  kategori: buah
+  indonesia: Persik (kuning)
+  arab: خَوْخٌ أَصْفَرُ
+  transliterasi: khawkh aṣfar
+  arti: Persik kuning
+- nomor: 88
+  kategori: buah
+  indonesia: Plum (kuning)
+  arab: بَرْقُوقٌ أَصْفَرُ
+  transliterasi: barqūq aṣfar
+  arti: Plum kuning
+- nomor: 89
+  kategori: buah
+  indonesia: Aprikot (kuning)
+  arab: مِشْمِشٌ أَصْفَرُ
+  transliterasi: mishmish aṣfar
+  arti: Aprikot kuning
+- nomor: 90
+  kategori: buah
+  indonesia: Ceri (kuning)
+  arab: كَرَزٌ أَصْفَرُ
+  transliterasi: karaz aṣfar
+  arti: Ceri kuning
+- nomor: 91
+  kategori: buah
+  indonesia: Stroberi (kuning)
+  arab: فَرَاوِلَةٌ أَصْفَرُ
+  transliterasi: farāwilah aṣfar
+  arti: Stroberi kuning
+- nomor: 92
+  kategori: buah
+  indonesia: Leci (kuning)
+  arab: لِيتْشِي أَصْفَرُ
+  transliterasi: lītshī aṣfar
+  arti: Leci kuning
+- nomor: 93
+  kategori: buah
+  indonesia: Kiwi (kuning)
+  arab: كِيوِي أَصْفَرُ
+  transliterasi: kīwī aṣfar
+  arti: Kiwi kuning
+- nomor: 94
+  kategori: buah
+  indonesia: Delima (kuning)
+  arab: رُمَّانٌ أَصْفَرُ
+  transliterasi: rummān aṣfar
+  arti: Delima kuning
+- nomor: 95
+  kategori: buah
+  indonesia: Kurma (kuning)
+  arab: تَمْرٌ أَصْفَرُ
+  transliterasi: tamr aṣfar
+  arti: Kurma kuning
+- nomor: 96
+  kategori: buah
+  indonesia: Tin (kuning)
+  arab: تِينٌ أَصْفَرُ
+  transliterasi: tīn aṣfar
+  arti: Tin kuning
+- nomor: 97
+  kategori: buah
+  indonesia: Zaitun (kuning)
+  arab: زَيْتُونٌ أَصْفَرُ
+  transliterasi: zaytūn aṣfar
+  arti: Zaitun kuning
+- nomor: 98
+  kategori: buah
+  indonesia: Kelapa (kuning)
+  arab: جَوْزُ الْهِنْدِ أَصْفَرُ
+  transliterasi: jawz al-hind aṣfar
+  arti: Kelapa kuning
+- nomor: 99
+  kategori: buah
+  indonesia: Alpukat (kuning)
+  arab: أَفُوكَادُو أَصْفَرُ
+  transliterasi: afūkādū aṣfar
+  arti: Alpukat kuning
+- nomor: 100
+  kategori: buah
+  indonesia: Salak (kuning)
+  arab: سَلَاك أَصْفَرُ
+  transliterasi: salāk aṣfar
+  arti: Salak kuning
+- nomor: 101
+  kategori: buah
+  indonesia: Apel (manis)
+  arab: تُفَّاحٌ حُلْوٌ
+  transliterasi: tuffāḥ ḥulw
+  arti: Apel manis
+- nomor: 102
+  kategori: buah
+  indonesia: Pisang (manis)
+  arab: مَوْزٌ حُلْوٌ
+  transliterasi: mawz ḥulw
+  arti: Pisang manis
+- nomor: 103
+  kategori: buah
+  indonesia: Anggur (manis)
+  arab: عِنَبٌ حُلْوٌ
+  transliterasi: ‘inab ḥulw
+  arti: Anggur manis
+- nomor: 104
+  kategori: buah
+  indonesia: Jeruk (manis)
+  arab: بُرْتُقَالٌ حُلْوٌ
+  transliterasi: burtuqāl ḥulw
+  arti: Jeruk manis
+- nomor: 105
+  kategori: buah
+  indonesia: Mangga (manis)
+  arab: مَانْجُو حُلْوٌ
+  transliterasi: mānjū ḥulw
+  arti: Mangga manis
+- nomor: 106
+  kategori: buah
+  indonesia: Pepaya (manis)
+  arab: بَابَايَا حُلْوٌ
+  transliterasi: bābāyā ḥulw
+  arti: Pepaya manis
+- nomor: 107
+  kategori: buah
+  indonesia: Nanas (manis)
+  arab: أَنَانَاسٌ حُلْوٌ
+  transliterasi: anānās ḥulw
+  arti: Nanas manis
+- nomor: 108
+  kategori: buah
+  indonesia: Semangka (manis)
+  arab: بِطِّيخٌ حُلْوٌ
+  transliterasi: biṭṭīkh ḥulw
+  arti: Semangka manis
+- nomor: 109
+  kategori: buah
+  indonesia: Melon (manis)
+  arab: شَمَّامٌ حُلْوٌ
+  transliterasi: syammām ḥulw
+  arti: Melon manis
+- nomor: 110
+  kategori: buah
+  indonesia: Jambu Biji (manis)
+  arab: جَوَّافَةٌ حُلْوٌ
+  transliterasi: jawwāfah ḥulw
+  arti: Jambu Biji manis
+- nomor: 111
+  kategori: buah
+  indonesia: Pir (manis)
+  arab: إِجَّاصٌ حُلْوٌ
+  transliterasi: ijjāṣ ḥulw
+  arti: Pir manis
+- nomor: 112
+  kategori: buah
+  indonesia: Persik (manis)
+  arab: خَوْخٌ حُلْوٌ
+  transliterasi: khawkh ḥulw
+  arti: Persik manis
+- nomor: 113
+  kategori: buah
+  indonesia: Plum (manis)
+  arab: بَرْقُوقٌ حُلْوٌ
+  transliterasi: barqūq ḥulw
+  arti: Plum manis
+- nomor: 114
+  kategori: buah
+  indonesia: Aprikot (manis)
+  arab: مِشْمِشٌ حُلْوٌ
+  transliterasi: mishmish ḥulw
+  arti: Aprikot manis
+- nomor: 115
+  kategori: buah
+  indonesia: Ceri (manis)
+  arab: كَرَزٌ حُلْوٌ
+  transliterasi: karaz ḥulw
+  arti: Ceri manis
+- nomor: 116
+  kategori: buah
+  indonesia: Stroberi (manis)
+  arab: فَرَاوِلَةٌ حُلْوٌ
+  transliterasi: farāwilah ḥulw
+  arti: Stroberi manis
+- nomor: 117
+  kategori: buah
+  indonesia: Leci (manis)
+  arab: لِيتْشِي حُلْوٌ
+  transliterasi: lītshī ḥulw
+  arti: Leci manis
+- nomor: 118
+  kategori: buah
+  indonesia: Kiwi (manis)
+  arab: كِيوِي حُلْوٌ
+  transliterasi: kīwī ḥulw
+  arti: Kiwi manis
+- nomor: 119
+  kategori: buah
+  indonesia: Delima (manis)
+  arab: رُمَّانٌ حُلْوٌ
+  transliterasi: rummān ḥulw
+  arti: Delima manis
+- nomor: 120
+  kategori: buah
+  indonesia: Kurma (manis)
+  arab: تَمْرٌ حُلْوٌ
+  transliterasi: tamr ḥulw
+  arti: Kurma manis
+- nomor: 121
+  kategori: buah
+  indonesia: Tin (manis)
+  arab: تِينٌ حُلْوٌ
+  transliterasi: tīn ḥulw
+  arti: Tin manis
+- nomor: 122
+  kategori: buah
+  indonesia: Zaitun (manis)
+  arab: زَيْتُونٌ حُلْوٌ
+  transliterasi: zaytūn ḥulw
+  arti: Zaitun manis
+- nomor: 123
+  kategori: buah
+  indonesia: Kelapa (manis)
+  arab: جَوْزُ الْهِنْدِ حُلْوٌ
+  transliterasi: jawz al-hind ḥulw
+  arti: Kelapa manis
+- nomor: 124
+  kategori: buah
+  indonesia: Alpukat (manis)
+  arab: أَفُوكَادُو حُلْوٌ
+  transliterasi: afūkādū ḥulw
+  arti: Alpukat manis
+- nomor: 125
+  kategori: buah
+  indonesia: Salak (manis)
+  arab: سَلَاك حُلْوٌ
+  transliterasi: salāk ḥulw
+  arti: Salak manis
+- nomor: 126
+  kategori: hewan
+  indonesia: Kucing
+  arab: قِطٌّ
+  transliterasi: qiṭṭ
+  arti: Kucing
+- nomor: 127
+  kategori: hewan
+  indonesia: Anjing
+  arab: كَلْبٌ
+  transliterasi: kalb
+  arti: Anjing
+- nomor: 128
+  kategori: hewan
+  indonesia: Sapi
+  arab: بَقَرَةٌ
+  transliterasi: baqarah
+  arti: Sapi
+- nomor: 129
+  kategori: hewan
+  indonesia: Kerbau
+  arab: جَامُوسٌ
+  transliterasi: jāmūs
+  arti: Kerbau
+- nomor: 130
+  kategori: hewan
+  indonesia: Kambing
+  arab: مَاعِزٌ
+  transliterasi: mā‘iz
+  arti: Kambing
+- nomor: 131
+  kategori: hewan
+  indonesia: Domba
+  arab: خَرُوفٌ
+  transliterasi: kharūf
+  arti: Domba
+- nomor: 132
+  kategori: hewan
+  indonesia: Kuda
+  arab: حِصَانٌ
+  transliterasi: ḥiṣān
+  arti: Kuda
+- nomor: 133
+  kategori: hewan
+  indonesia: Keledai
+  arab: حِمَارٌ
+  transliterasi: ḥimār
+  arti: Keledai
+- nomor: 134
+  kategori: hewan
+  indonesia: Unta
+  arab: جَمَلٌ
+  transliterasi: jamal
+  arti: Unta
+- nomor: 135
+  kategori: hewan
+  indonesia: Kelinci
+  arab: أَرْنَبٌ
+  transliterasi: arnab
+  arti: Kelinci
+- nomor: 136
+  kategori: hewan
+  indonesia: Ayam
+  arab: دَجَاجَةٌ
+  transliterasi: dajājah
+  arti: Ayam
+- nomor: 137
+  kategori: hewan
+  indonesia: Bebek
+  arab: بَطَّةٌ
+  transliterasi: baṭṭah
+  arti: Bebek
+- nomor: 138
+  kategori: hewan
+  indonesia: Angsa
+  arab: إِوَزَّةٌ
+  transliterasi: iwazzah
+  arti: Angsa
+- nomor: 139
+  kategori: hewan
+  indonesia: Merpati
+  arab: حَمَامَةٌ
+  transliterasi: ḥamāmah
+  arti: Merpati
+- nomor: 140
+  kategori: hewan
+  indonesia: Elang
+  arab: نَسْرٌ
+  transliterasi: nasr
+  arti: Elang
+- nomor: 141
+  kategori: hewan
+  indonesia: Burung Hantu
+  arab: بُومَةٌ
+  transliterasi: būmah
+  arti: Burung Hantu
+- nomor: 142
+  kategori: hewan
+  indonesia: Merak
+  arab: طَاوُوسٌ
+  transliterasi: ṭāwūs
+  arti: Merak
+- nomor: 143
+  kategori: hewan
+  indonesia: Penguin
+  arab: بَطْرِيقٌ
+  transliterasi: baṭrīq
+  arti: Penguin
+- nomor: 144
+  kategori: hewan
+  indonesia: Singa
+  arab: أَسَدٌ
+  transliterasi: asad
+  arti: Singa
+- nomor: 145
+  kategori: hewan
+  indonesia: Harimau
+  arab: نَمِرٌ
+  transliterasi: namir
+  arti: Harimau
+- nomor: 146
+  kategori: hewan
+  indonesia: Rubah
+  arab: ثَعْلَبٌ
+  transliterasi: tha‘lab
+  arti: Rubah
+- nomor: 147
+  kategori: hewan
+  indonesia: Beruang
+  arab: دُبٌّ
+  transliterasi: dubb
+  arti: Beruang
+- nomor: 148
+  kategori: hewan
+  indonesia: Gajah
+  arab: فِيلٌ
+  transliterasi: fīl
+  arti: Gajah
+- nomor: 149
+  kategori: hewan
+  indonesia: Jerapah
+  arab: زَرَافَةٌ
+  transliterasi: zarāfah
+  arti: Jerapah
+- nomor: 150
+  kategori: hewan
+  indonesia: Zebra
+  arab: حِمَارٌ وَحْشِيٌّ
+  transliterasi: ḥimār waḥshī
+  arti: Zebra
+- nomor: 151
+  kategori: hewan
+  indonesia: Kucing (jantan)
+  arab: قِطٌّ ذَكَرٌ
+  transliterasi: qiṭṭ dhakar
+  arti: Kucing jantan
+- nomor: 152
+  kategori: hewan
+  indonesia: Anjing (jantan)
+  arab: كَلْبٌ ذَكَرٌ
+  transliterasi: kalb dhakar
+  arti: Anjing jantan
+- nomor: 153
+  kategori: hewan
+  indonesia: Sapi (jantan)
+  arab: بَقَرَةٌ ذَكَرٌ
+  transliterasi: baqarah dhakar
+  arti: Sapi jantan
+- nomor: 154
+  kategori: hewan
+  indonesia: Kerbau (jantan)
+  arab: جَامُوسٌ ذَكَرٌ
+  transliterasi: jāmūs dhakar
+  arti: Kerbau jantan
+- nomor: 155
+  kategori: hewan
+  indonesia: Kambing (jantan)
+  arab: مَاعِزٌ ذَكَرٌ
+  transliterasi: mā‘iz dhakar
+  arti: Kambing jantan
+- nomor: 156
+  kategori: hewan
+  indonesia: Domba (jantan)
+  arab: خَرُوفٌ ذَكَرٌ
+  transliterasi: kharūf dhakar
+  arti: Domba jantan
+- nomor: 157
+  kategori: hewan
+  indonesia: Kuda (jantan)
+  arab: حِصَانٌ ذَكَرٌ
+  transliterasi: ḥiṣān dhakar
+  arti: Kuda jantan
+- nomor: 158
+  kategori: hewan
+  indonesia: Keledai (jantan)
+  arab: حِمَارٌ ذَكَرٌ
+  transliterasi: ḥimār dhakar
+  arti: Keledai jantan
+- nomor: 159
+  kategori: hewan
+  indonesia: Unta (jantan)
+  arab: جَمَلٌ ذَكَرٌ
+  transliterasi: jamal dhakar
+  arti: Unta jantan
+- nomor: 160
+  kategori: hewan
+  indonesia: Kelinci (jantan)
+  arab: أَرْنَبٌ ذَكَرٌ
+  transliterasi: arnab dhakar
+  arti: Kelinci jantan
+- nomor: 161
+  kategori: hewan
+  indonesia: Ayam (jantan)
+  arab: دَجَاجَةٌ ذَكَرٌ
+  transliterasi: dajājah dhakar
+  arti: Ayam jantan
+- nomor: 162
+  kategori: hewan
+  indonesia: Bebek (jantan)
+  arab: بَطَّةٌ ذَكَرٌ
+  transliterasi: baṭṭah dhakar
+  arti: Bebek jantan
+- nomor: 163
+  kategori: hewan
+  indonesia: Angsa (jantan)
+  arab: إِوَزَّةٌ ذَكَرٌ
+  transliterasi: iwazzah dhakar
+  arti: Angsa jantan
+- nomor: 164
+  kategori: hewan
+  indonesia: Merpati (jantan)
+  arab: حَمَامَةٌ ذَكَرٌ
+  transliterasi: ḥamāmah dhakar
+  arti: Merpati jantan
+- nomor: 165
+  kategori: hewan
+  indonesia: Elang (jantan)
+  arab: نَسْرٌ ذَكَرٌ
+  transliterasi: nasr dhakar
+  arti: Elang jantan
+- nomor: 166
+  kategori: hewan
+  indonesia: Burung Hantu (jantan)
+  arab: بُومَةٌ ذَكَرٌ
+  transliterasi: būmah dhakar
+  arti: Burung Hantu jantan
+- nomor: 167
+  kategori: hewan
+  indonesia: Merak (jantan)
+  arab: طَاوُوسٌ ذَكَرٌ
+  transliterasi: ṭāwūs dhakar
+  arti: Merak jantan
+- nomor: 168
+  kategori: hewan
+  indonesia: Penguin (jantan)
+  arab: بَطْرِيقٌ ذَكَرٌ
+  transliterasi: baṭrīq dhakar
+  arti: Penguin jantan
+- nomor: 169
+  kategori: hewan
+  indonesia: Singa (jantan)
+  arab: أَسَدٌ ذَكَرٌ
+  transliterasi: asad dhakar
+  arti: Singa jantan
+- nomor: 170
+  kategori: hewan
+  indonesia: Harimau (jantan)
+  arab: نَمِرٌ ذَكَرٌ
+  transliterasi: namir dhakar
+  arti: Harimau jantan
+- nomor: 171
+  kategori: hewan
+  indonesia: Rubah (jantan)
+  arab: ثَعْلَبٌ ذَكَرٌ
+  transliterasi: tha‘lab dhakar
+  arti: Rubah jantan
+- nomor: 172
+  kategori: hewan
+  indonesia: Beruang (jantan)
+  arab: دُبٌّ ذَكَرٌ
+  transliterasi: dubb dhakar
+  arti: Beruang jantan
+- nomor: 173
+  kategori: hewan
+  indonesia: Gajah (jantan)
+  arab: فِيلٌ ذَكَرٌ
+  transliterasi: fīl dhakar
+  arti: Gajah jantan
+- nomor: 174
+  kategori: hewan
+  indonesia: Jerapah (jantan)
+  arab: زَرَافَةٌ ذَكَرٌ
+  transliterasi: zarāfah dhakar
+  arti: Jerapah jantan
+- nomor: 175
+  kategori: hewan
+  indonesia: Zebra (jantan)
+  arab: حِمَارٌ وَحْشِيٌّ ذَكَرٌ
+  transliterasi: ḥimār waḥshī dhakar
+  arti: Zebra jantan
+- nomor: 176
+  kategori: hewan
+  indonesia: Kucing (betina)
+  arab: قِطٌّ أُنْثَى
+  transliterasi: qiṭṭ unthā
+  arti: Kucing betina
+- nomor: 177
+  kategori: hewan
+  indonesia: Anjing (betina)
+  arab: كَلْبٌ أُنْثَى
+  transliterasi: kalb unthā
+  arti: Anjing betina
+- nomor: 178
+  kategori: hewan
+  indonesia: Sapi (betina)
+  arab: بَقَرَةٌ أُنْثَى
+  transliterasi: baqarah unthā
+  arti: Sapi betina
+- nomor: 179
+  kategori: hewan
+  indonesia: Kerbau (betina)
+  arab: جَامُوسٌ أُنْثَى
+  transliterasi: jāmūs unthā
+  arti: Kerbau betina
+- nomor: 180
+  kategori: hewan
+  indonesia: Kambing (betina)
+  arab: مَاعِزٌ أُنْثَى
+  transliterasi: mā‘iz unthā
+  arti: Kambing betina
+- nomor: 181
+  kategori: hewan
+  indonesia: Domba (betina)
+  arab: خَرُوفٌ أُنْثَى
+  transliterasi: kharūf unthā
+  arti: Domba betina
+- nomor: 182
+  kategori: hewan
+  indonesia: Kuda (betina)
+  arab: حِصَانٌ أُنْثَى
+  transliterasi: ḥiṣān unthā
+  arti: Kuda betina
+- nomor: 183
+  kategori: hewan
+  indonesia: Keledai (betina)
+  arab: حِمَارٌ أُنْثَى
+  transliterasi: ḥimār unthā
+  arti: Keledai betina
+- nomor: 184
+  kategori: hewan
+  indonesia: Unta (betina)
+  arab: جَمَلٌ أُنْثَى
+  transliterasi: jamal unthā
+  arti: Unta betina
+- nomor: 185
+  kategori: hewan
+  indonesia: Kelinci (betina)
+  arab: أَرْنَبٌ أُنْثَى
+  transliterasi: arnab unthā
+  arti: Kelinci betina
+- nomor: 186
+  kategori: hewan
+  indonesia: Ayam (betina)
+  arab: دَجَاجَةٌ أُنْثَى
+  transliterasi: dajājah unthā
+  arti: Ayam betina
+- nomor: 187
+  kategori: hewan
+  indonesia: Bebek (betina)
+  arab: بَطَّةٌ أُنْثَى
+  transliterasi: baṭṭah unthā
+  arti: Bebek betina
+- nomor: 188
+  kategori: hewan
+  indonesia: Angsa (betina)
+  arab: إِوَزَّةٌ أُنْثَى
+  transliterasi: iwazzah unthā
+  arti: Angsa betina
+- nomor: 189
+  kategori: hewan
+  indonesia: Merpati (betina)
+  arab: حَمَامَةٌ أُنْثَى
+  transliterasi: ḥamāmah unthā
+  arti: Merpati betina
+- nomor: 190
+  kategori: hewan
+  indonesia: Elang (betina)
+  arab: نَسْرٌ أُنْثَى
+  transliterasi: nasr unthā
+  arti: Elang betina
+- nomor: 191
+  kategori: hewan
+  indonesia: Burung Hantu (betina)
+  arab: بُومَةٌ أُنْثَى
+  transliterasi: būmah unthā
+  arti: Burung Hantu betina
+- nomor: 192
+  kategori: hewan
+  indonesia: Merak (betina)
+  arab: طَاوُوسٌ أُنْثَى
+  transliterasi: ṭāwūs unthā
+  arti: Merak betina
+- nomor: 193
+  kategori: hewan
+  indonesia: Penguin (betina)
+  arab: بَطْرِيقٌ أُنْثَى
+  transliterasi: baṭrīq unthā
+  arti: Penguin betina
+- nomor: 194
+  kategori: hewan
+  indonesia: Singa (betina)
+  arab: أَسَدٌ أُنْثَى
+  transliterasi: asad unthā
+  arti: Singa betina
+- nomor: 195
+  kategori: hewan
+  indonesia: Harimau (betina)
+  arab: نَمِرٌ أُنْثَى
+  transliterasi: namir unthā
+  arti: Harimau betina
+- nomor: 196
+  kategori: hewan
+  indonesia: Rubah (betina)
+  arab: ثَعْلَبٌ أُنْثَى
+  transliterasi: tha‘lab unthā
+  arti: Rubah betina
+- nomor: 197
+  kategori: hewan
+  indonesia: Beruang (betina)
+  arab: دُبٌّ أُنْثَى
+  transliterasi: dubb unthā
+  arti: Beruang betina
+- nomor: 198
+  kategori: hewan
+  indonesia: Gajah (betina)
+  arab: فِيلٌ أُنْثَى
+  transliterasi: fīl unthā
+  arti: Gajah betina
+- nomor: 199
+  kategori: hewan
+  indonesia: Jerapah (betina)
+  arab: زَرَافَةٌ أُنْثَى
+  transliterasi: zarāfah unthā
+  arti: Jerapah betina
+- nomor: 200
+  kategori: hewan
+  indonesia: Zebra (betina)
+  arab: حِمَارٌ وَحْشِيٌّ أُنْثَى
+  transliterasi: ḥimār waḥshī unthā
+  arti: Zebra betina
+- nomor: 201
+  kategori: hewan
+  indonesia: Kucing (anak)
+  arab: قِطٌّ صَغِيرٌ
+  transliterasi: qiṭṭ ṣaghīr
+  arti: Kucing anak
+- nomor: 202
+  kategori: hewan
+  indonesia: Anjing (anak)
+  arab: كَلْبٌ صَغِيرٌ
+  transliterasi: kalb ṣaghīr
+  arti: Anjing anak
+- nomor: 203
+  kategori: hewan
+  indonesia: Sapi (anak)
+  arab: بَقَرَةٌ صَغِيرٌ
+  transliterasi: baqarah ṣaghīr
+  arti: Sapi anak
+- nomor: 204
+  kategori: hewan
+  indonesia: Kerbau (anak)
+  arab: جَامُوسٌ صَغِيرٌ
+  transliterasi: jāmūs ṣaghīr
+  arti: Kerbau anak
+- nomor: 205
+  kategori: hewan
+  indonesia: Kambing (anak)
+  arab: مَاعِزٌ صَغِيرٌ
+  transliterasi: mā‘iz ṣaghīr
+  arti: Kambing anak
+- nomor: 206
+  kategori: hewan
+  indonesia: Domba (anak)
+  arab: خَرُوفٌ صَغِيرٌ
+  transliterasi: kharūf ṣaghīr
+  arti: Domba anak
+- nomor: 207
+  kategori: hewan
+  indonesia: Kuda (anak)
+  arab: حِصَانٌ صَغِيرٌ
+  transliterasi: ḥiṣān ṣaghīr
+  arti: Kuda anak
+- nomor: 208
+  kategori: hewan
+  indonesia: Keledai (anak)
+  arab: حِمَارٌ صَغِيرٌ
+  transliterasi: ḥimār ṣaghīr
+  arti: Keledai anak
+- nomor: 209
+  kategori: hewan
+  indonesia: Unta (anak)
+  arab: جَمَلٌ صَغِيرٌ
+  transliterasi: jamal ṣaghīr
+  arti: Unta anak
+- nomor: 210
+  kategori: hewan
+  indonesia: Kelinci (anak)
+  arab: أَرْنَبٌ صَغِيرٌ
+  transliterasi: arnab ṣaghīr
+  arti: Kelinci anak
+- nomor: 211
+  kategori: hewan
+  indonesia: Ayam (anak)
+  arab: دَجَاجَةٌ صَغِيرٌ
+  transliterasi: dajājah ṣaghīr
+  arti: Ayam anak
+- nomor: 212
+  kategori: hewan
+  indonesia: Bebek (anak)
+  arab: بَطَّةٌ صَغِيرٌ
+  transliterasi: baṭṭah ṣaghīr
+  arti: Bebek anak
+- nomor: 213
+  kategori: hewan
+  indonesia: Angsa (anak)
+  arab: إِوَزَّةٌ صَغِيرٌ
+  transliterasi: iwazzah ṣaghīr
+  arti: Angsa anak
+- nomor: 214
+  kategori: hewan
+  indonesia: Merpati (anak)
+  arab: حَمَامَةٌ صَغِيرٌ
+  transliterasi: ḥamāmah ṣaghīr
+  arti: Merpati anak
+- nomor: 215
+  kategori: hewan
+  indonesia: Elang (anak)
+  arab: نَسْرٌ صَغِيرٌ
+  transliterasi: nasr ṣaghīr
+  arti: Elang anak
+- nomor: 216
+  kategori: hewan
+  indonesia: Burung Hantu (anak)
+  arab: بُومَةٌ صَغِيرٌ
+  transliterasi: būmah ṣaghīr
+  arti: Burung Hantu anak
+- nomor: 217
+  kategori: hewan
+  indonesia: Merak (anak)
+  arab: طَاوُوسٌ صَغِيرٌ
+  transliterasi: ṭāwūs ṣaghīr
+  arti: Merak anak
+- nomor: 218
+  kategori: hewan
+  indonesia: Penguin (anak)
+  arab: بَطْرِيقٌ صَغِيرٌ
+  transliterasi: baṭrīq ṣaghīr
+  arti: Penguin anak
+- nomor: 219
+  kategori: hewan
+  indonesia: Singa (anak)
+  arab: أَسَدٌ صَغِيرٌ
+  transliterasi: asad ṣaghīr
+  arti: Singa anak
+- nomor: 220
+  kategori: hewan
+  indonesia: Harimau (anak)
+  arab: نَمِرٌ صَغِيرٌ
+  transliterasi: namir ṣaghīr
+  arti: Harimau anak
+- nomor: 221
+  kategori: hewan
+  indonesia: Rubah (anak)
+  arab: ثَعْلَبٌ صَغِيرٌ
+  transliterasi: tha‘lab ṣaghīr
+  arti: Rubah anak
+- nomor: 222
+  kategori: hewan
+  indonesia: Beruang (anak)
+  arab: دُبٌّ صَغِيرٌ
+  transliterasi: dubb ṣaghīr
+  arti: Beruang anak
+- nomor: 223
+  kategori: hewan
+  indonesia: Gajah (anak)
+  arab: فِيلٌ صَغِيرٌ
+  transliterasi: fīl ṣaghīr
+  arti: Gajah anak
+- nomor: 224
+  kategori: hewan
+  indonesia: Jerapah (anak)
+  arab: زَرَافَةٌ صَغِيرٌ
+  transliterasi: zarāfah ṣaghīr
+  arti: Jerapah anak
+- nomor: 225
+  kategori: hewan
+  indonesia: Zebra (anak)
+  arab: حِمَارٌ وَحْشِيٌّ صَغِيرٌ
+  transliterasi: ḥimār waḥshī ṣaghīr
+  arti: Zebra anak
+- nomor: 226
+  kategori: hewan
+  indonesia: Kucing (liar)
+  arab: قِطٌّ بَرِّيٌّ
+  transliterasi: qiṭṭ barriyy
+  arti: Kucing liar
+- nomor: 227
+  kategori: hewan
+  indonesia: Anjing (liar)
+  arab: كَلْبٌ بَرِّيٌّ
+  transliterasi: kalb barriyy
+  arti: Anjing liar
+- nomor: 228
+  kategori: hewan
+  indonesia: Sapi (liar)
+  arab: بَقَرَةٌ بَرِّيٌّ
+  transliterasi: baqarah barriyy
+  arti: Sapi liar
+- nomor: 229
+  kategori: hewan
+  indonesia: Kerbau (liar)
+  arab: جَامُوسٌ بَرِّيٌّ
+  transliterasi: jāmūs barriyy
+  arti: Kerbau liar
+- nomor: 230
+  kategori: hewan
+  indonesia: Kambing (liar)
+  arab: مَاعِزٌ بَرِّيٌّ
+  transliterasi: mā‘iz barriyy
+  arti: Kambing liar
+- nomor: 231
+  kategori: hewan
+  indonesia: Domba (liar)
+  arab: خَرُوفٌ بَرِّيٌّ
+  transliterasi: kharūf barriyy
+  arti: Domba liar
+- nomor: 232
+  kategori: hewan
+  indonesia: Kuda (liar)
+  arab: حِصَانٌ بَرِّيٌّ
+  transliterasi: ḥiṣān barriyy
+  arti: Kuda liar
+- nomor: 233
+  kategori: hewan
+  indonesia: Keledai (liar)
+  arab: حِمَارٌ بَرِّيٌّ
+  transliterasi: ḥimār barriyy
+  arti: Keledai liar
+- nomor: 234
+  kategori: hewan
+  indonesia: Unta (liar)
+  arab: جَمَلٌ بَرِّيٌّ
+  transliterasi: jamal barriyy
+  arti: Unta liar
+- nomor: 235
+  kategori: hewan
+  indonesia: Kelinci (liar)
+  arab: أَرْنَبٌ بَرِّيٌّ
+  transliterasi: arnab barriyy
+  arti: Kelinci liar
+- nomor: 236
+  kategori: hewan
+  indonesia: Ayam (liar)
+  arab: دَجَاجَةٌ بَرِّيٌّ
+  transliterasi: dajājah barriyy
+  arti: Ayam liar
+- nomor: 237
+  kategori: hewan
+  indonesia: Bebek (liar)
+  arab: بَطَّةٌ بَرِّيٌّ
+  transliterasi: baṭṭah barriyy
+  arti: Bebek liar
+- nomor: 238
+  kategori: hewan
+  indonesia: Angsa (liar)
+  arab: إِوَزَّةٌ بَرِّيٌّ
+  transliterasi: iwazzah barriyy
+  arti: Angsa liar
+- nomor: 239
+  kategori: hewan
+  indonesia: Merpati (liar)
+  arab: حَمَامَةٌ بَرِّيٌّ
+  transliterasi: ḥamāmah barriyy
+  arti: Merpati liar
+- nomor: 240
+  kategori: hewan
+  indonesia: Elang (liar)
+  arab: نَسْرٌ بَرِّيٌّ
+  transliterasi: nasr barriyy
+  arti: Elang liar
+- nomor: 241
+  kategori: hewan
+  indonesia: Burung Hantu (liar)
+  arab: بُومَةٌ بَرِّيٌّ
+  transliterasi: būmah barriyy
+  arti: Burung Hantu liar
+- nomor: 242
+  kategori: hewan
+  indonesia: Merak (liar)
+  arab: طَاوُوسٌ بَرِّيٌّ
+  transliterasi: ṭāwūs barriyy
+  arti: Merak liar
+- nomor: 243
+  kategori: hewan
+  indonesia: Penguin (liar)
+  arab: بَطْرِيقٌ بَرِّيٌّ
+  transliterasi: baṭrīq barriyy
+  arti: Penguin liar
+- nomor: 244
+  kategori: hewan
+  indonesia: Singa (liar)
+  arab: أَسَدٌ بَرِّيٌّ
+  transliterasi: asad barriyy
+  arti: Singa liar
+- nomor: 245
+  kategori: hewan
+  indonesia: Harimau (liar)
+  arab: نَمِرٌ بَرِّيٌّ
+  transliterasi: namir barriyy
+  arti: Harimau liar
+- nomor: 246
+  kategori: hewan
+  indonesia: Rubah (liar)
+  arab: ثَعْلَبٌ بَرِّيٌّ
+  transliterasi: tha‘lab barriyy
+  arti: Rubah liar
+- nomor: 247
+  kategori: hewan
+  indonesia: Beruang (liar)
+  arab: دُبٌّ بَرِّيٌّ
+  transliterasi: dubb barriyy
+  arti: Beruang liar
+- nomor: 248
+  kategori: hewan
+  indonesia: Gajah (liar)
+  arab: فِيلٌ بَرِّيٌّ
+  transliterasi: fīl barriyy
+  arti: Gajah liar
+- nomor: 249
+  kategori: hewan
+  indonesia: Jerapah (liar)
+  arab: زَرَافَةٌ بَرِّيٌّ
+  transliterasi: zarāfah barriyy
+  arti: Jerapah liar
+- nomor: 250
+  kategori: hewan
+  indonesia: Zebra (liar)
+  arab: حِمَارٌ وَحْشِيٌّ بَرِّيٌّ
+  transliterasi: ḥimār waḥshī barriyy
+  arti: Zebra liar
+- nomor: 251
+  kategori: transportasi
+  indonesia: Mobil
+  arab: سَيَّارَةٌ
+  transliterasi: sayyārah
+  arti: Mobil
+- nomor: 252
+  kategori: transportasi
+  indonesia: Sepeda
+  arab: دَرَّاجَةٌ
+  transliterasi: darrājah
+  arti: Sepeda
+- nomor: 253
+  kategori: transportasi
+  indonesia: Sepeda Motor
+  arab: دَرَّاجَةٌ نَارِيَّةٌ
+  transliterasi: darrājah nāriyyah
+  arti: Sepeda Motor
+- nomor: 254
+  kategori: transportasi
+  indonesia: Bus
+  arab: حَافِلَةٌ
+  transliterasi: ḥāfilah
+  arti: Bus
+- nomor: 255
+  kategori: transportasi
+  indonesia: Truk
+  arab: شَاحِنَةٌ
+  transliterasi: syāḥinah
+  arti: Truk
+- nomor: 256
+  kategori: transportasi
+  indonesia: Taksi
+  arab: سَيَّارَةُ أُجْرَةٍ
+  transliterasi: sayyārat ujrah
+  arti: Taksi
+- nomor: 257
+  kategori: transportasi
+  indonesia: Ambulans
+  arab: سَيَّارَةُ إِسْعَافٍ
+  transliterasi: sayyārat is‘āf
+  arti: Ambulans
+- nomor: 258
+  kategori: transportasi
+  indonesia: Mobil Polisi
+  arab: سَيَّارَةُ الشُّرْطَةِ
+  transliterasi: sayyārat asy-syurṭah
+  arti: Mobil Polisi
+- nomor: 259
+  kategori: transportasi
+  indonesia: Kereta Api
+  arab: قِطَارٌ
+  transliterasi: qiṭār
+  arti: Kereta Api
+- nomor: 260
+  kategori: transportasi
+  indonesia: Kereta Cepat
+  arab: قِطَارٌ سَرِيعٌ
+  transliterasi: qiṭār sarī‘
+  arti: Kereta Cepat
+- nomor: 261
+  kategori: transportasi
+  indonesia: Pesawat
+  arab: طَائِرَةٌ
+  transliterasi: ṭā’irah
+  arti: Pesawat
+- nomor: 262
+  kategori: transportasi
+  indonesia: Helikopter
+  arab: مِرْوَحِيَّةٌ
+  transliterasi: mirwaḥiyyah
+  arti: Helikopter
+- nomor: 263
+  kategori: transportasi
+  indonesia: Balon Udara
+  arab: مِنْطَادٌ
+  transliterasi: minṭād
+  arti: Balon Udara
+- nomor: 264
+  kategori: transportasi
+  indonesia: Kapal
+  arab: سَفِينَةٌ
+  transliterasi: safīnah
+  arti: Kapal
+- nomor: 265
+  kategori: transportasi
+  indonesia: Perahu
+  arab: قَارِبٌ
+  transliterasi: qārib
+  arti: Perahu
+- nomor: 266
+  kategori: transportasi
+  indonesia: Kapal Feri
+  arab: عَبَّارَةٌ
+  transliterasi: ‘abbārah
+  arti: Kapal Feri
+- nomor: 267
+  kategori: transportasi
+  indonesia: Kapal Selam
+  arab: غَوَّاصَةٌ
+  transliterasi: ghawwāṣah
+  arti: Kapal Selam
+- nomor: 268
+  kategori: transportasi
+  indonesia: Kapal Layar
+  arab: سَفِينَةٌ شِرَاعِيَّةٌ
+  transliterasi: safīnah syirā‘iyyah
+  arti: Kapal Layar
+- nomor: 269
+  kategori: transportasi
+  indonesia: Skuter
+  arab: دَرَّاجَةٌ صَغِيرَةٌ
+  transliterasi: darrājah ṣaghīrah
+  arti: Skuter
+- nomor: 270
+  kategori: transportasi
+  indonesia: Becak
+  arab: عَرَبَةٌ ذَاتُ ثَلَاثِ عَجَلَاتٍ
+  transliterasi: ‘arabah dhāt thalāth ‘ajalāt
+  arti: Becak
+- nomor: 271
+  kategori: transportasi
+  indonesia: Delman
+  arab: عَرَبَةٌ تَجُرُّهَا الْخَيْلُ
+  transliterasi: ‘arabah tajurruhā al-khayl
+  arti: Delman
+- nomor: 272
+  kategori: transportasi
+  indonesia: Traktor
+  arab: جَرَّارٌ
+  transliterasi: jarrār
+  arti: Traktor
+- nomor: 273
+  kategori: transportasi
+  indonesia: Kapal Pesiar
+  arab: سَفِينَةٌ سِيَاحِيَّةٌ
+  transliterasi: safīnah siyāḥiyyah
+  arti: Kapal Pesiar
+- nomor: 274
+  kategori: transportasi
+  indonesia: Drone
+  arab: طَائِرَةٌ مُسَيَّرَةٌ
+  transliterasi: ṭā’irah musayyarah
+  arti: Drone
+- nomor: 275
+  kategori: transportasi
+  indonesia: Roket
+  arab: صَارُوخٌ
+  transliterasi: ṣārūkh
+  arti: Roket
+- nomor: 276
+  kategori: transportasi
+  indonesia: Mobil (listrik)
+  arab: سَيَّارَةٌ كَهْرَبَائِيٌّ
+  transliterasi: sayyārah kahrabā’iyy
+  arti: Mobil listrik
+- nomor: 277
+  kategori: transportasi
+  indonesia: Sepeda (listrik)
+  arab: دَرَّاجَةٌ كَهْرَبَائِيٌّ
+  transliterasi: darrājah kahrabā’iyy
+  arti: Sepeda listrik
+- nomor: 278
+  kategori: transportasi
+  indonesia: Sepeda Motor (listrik)
+  arab: دَرَّاجَةٌ نَارِيَّةٌ كَهْرَبَائِيٌّ
+  transliterasi: darrājah nāriyyah kahrabā’iyy
+  arti: Sepeda Motor listrik
+- nomor: 279
+  kategori: transportasi
+  indonesia: Bus (listrik)
+  arab: حَافِلَةٌ كَهْرَبَائِيٌّ
+  transliterasi: ḥāfilah kahrabā’iyy
+  arti: Bus listrik
+- nomor: 280
+  kategori: transportasi
+  indonesia: Truk (listrik)
+  arab: شَاحِنَةٌ كَهْرَبَائِيٌّ
+  transliterasi: syāḥinah kahrabā’iyy
+  arti: Truk listrik
+- nomor: 281
+  kategori: transportasi
+  indonesia: Taksi (listrik)
+  arab: سَيَّارَةُ أُجْرَةٍ كَهْرَبَائِيٌّ
+  transliterasi: sayyārat ujrah kahrabā’iyy
+  arti: Taksi listrik
+- nomor: 282
+  kategori: transportasi
+  indonesia: Ambulans (listrik)
+  arab: سَيَّارَةُ إِسْعَافٍ كَهْرَبَائِيٌّ
+  transliterasi: sayyārat is‘āf kahrabā’iyy
+  arti: Ambulans listrik
+- nomor: 283
+  kategori: transportasi
+  indonesia: Mobil Polisi (listrik)
+  arab: سَيَّارَةُ الشُّرْطَةِ كَهْرَبَائِيٌّ
+  transliterasi: sayyārat asy-syurṭah kahrabā’iyy
+  arti: Mobil Polisi listrik
+- nomor: 284
+  kategori: transportasi
+  indonesia: Kereta Api (listrik)
+  arab: قِطَارٌ كَهْرَبَائِيٌّ
+  transliterasi: qiṭār kahrabā’iyy
+  arti: Kereta Api listrik
+- nomor: 285
+  kategori: transportasi
+  indonesia: Kereta Cepat (listrik)
+  arab: قِطَارٌ سَرِيعٌ كَهْرَبَائِيٌّ
+  transliterasi: qiṭār sarī‘ kahrabā’iyy
+  arti: Kereta Cepat listrik
+- nomor: 286
+  kategori: transportasi
+  indonesia: Pesawat (listrik)
+  arab: طَائِرَةٌ كَهْرَبَائِيٌّ
+  transliterasi: ṭā’irah kahrabā’iyy
+  arti: Pesawat listrik
+- nomor: 287
+  kategori: transportasi
+  indonesia: Helikopter (listrik)
+  arab: مِرْوَحِيَّةٌ كَهْرَبَائِيٌّ
+  transliterasi: mirwaḥiyyah kahrabā’iyy
+  arti: Helikopter listrik
+- nomor: 288
+  kategori: transportasi
+  indonesia: Balon Udara (listrik)
+  arab: مِنْطَادٌ كَهْرَبَائِيٌّ
+  transliterasi: minṭād kahrabā’iyy
+  arti: Balon Udara listrik
+- nomor: 289
+  kategori: transportasi
+  indonesia: Kapal (listrik)
+  arab: سَفِينَةٌ كَهْرَبَائِيٌّ
+  transliterasi: safīnah kahrabā’iyy
+  arti: Kapal listrik
+- nomor: 290
+  kategori: transportasi
+  indonesia: Perahu (listrik)
+  arab: قَارِبٌ كَهْرَبَائِيٌّ
+  transliterasi: qārib kahrabā’iyy
+  arti: Perahu listrik
+- nomor: 291
+  kategori: transportasi
+  indonesia: Kapal Feri (listrik)
+  arab: عَبَّارَةٌ كَهْرَبَائِيٌّ
+  transliterasi: ‘abbārah kahrabā’iyy
+  arti: Kapal Feri listrik
+- nomor: 292
+  kategori: transportasi
+  indonesia: Kapal Selam (listrik)
+  arab: غَوَّاصَةٌ كَهْرَبَائِيٌّ
+  transliterasi: ghawwāṣah kahrabā’iyy
+  arti: Kapal Selam listrik
+- nomor: 293
+  kategori: transportasi
+  indonesia: Kapal Layar (listrik)
+  arab: سَفِينَةٌ شِرَاعِيَّةٌ كَهْرَبَائِيٌّ
+  transliterasi: safīnah syirā‘iyyah kahrabā’iyy
+  arti: Kapal Layar listrik
+- nomor: 294
+  kategori: transportasi
+  indonesia: Skuter (listrik)
+  arab: دَرَّاجَةٌ صَغِيرَةٌ كَهْرَبَائِيٌّ
+  transliterasi: darrājah ṣaghīrah kahrabā’iyy
+  arti: Skuter listrik
+- nomor: 295
+  kategori: transportasi
+  indonesia: Becak (listrik)
+  arab: عَرَبَةٌ ذَاتُ ثَلَاثِ عَجَلَاتٍ كَهْرَبَائِيٌّ
+  transliterasi: ‘arabah dhāt thalāth ‘ajalāt kahrabā’iyy
+  arti: Becak listrik
+- nomor: 296
+  kategori: transportasi
+  indonesia: Delman (listrik)
+  arab: عَرَبَةٌ تَجُرُّهَا الْخَيْلُ كَهْرَبَائِيٌّ
+  transliterasi: ‘arabah tajurruhā al-khayl kahrabā’iyy
+  arti: Delman listrik
+- nomor: 297
+  kategori: transportasi
+  indonesia: Traktor (listrik)
+  arab: جَرَّارٌ كَهْرَبَائِيٌّ
+  transliterasi: jarrār kahrabā’iyy
+  arti: Traktor listrik
+- nomor: 298
+  kategori: transportasi
+  indonesia: Kapal Pesiar (listrik)
+  arab: سَفِينَةٌ سِيَاحِيَّةٌ كَهْرَبَائِيٌّ
+  transliterasi: safīnah siyāḥiyyah kahrabā’iyy
+  arti: Kapal Pesiar listrik
+- nomor: 299
+  kategori: transportasi
+  indonesia: Drone (listrik)
+  arab: طَائِرَةٌ مُسَيَّرَةٌ كَهْرَبَائِيٌّ
+  transliterasi: ṭā’irah musayyarah kahrabā’iyy
+  arti: Drone listrik
+- nomor: 300
+  kategori: transportasi
+  indonesia: Roket (listrik)
+  arab: صَارُوخٌ كَهْرَبَائِيٌّ
+  transliterasi: ṣārūkh kahrabā’iyy
+  arti: Roket listrik
+- nomor: 301
+  kategori: transportasi
+  indonesia: Mobil (cepat)
+  arab: سَيَّارَةٌ سَرِيعٌ
+  transliterasi: sayyārah sarī‘
+  arti: Mobil cepat
+- nomor: 302
+  kategori: transportasi
+  indonesia: Sepeda (cepat)
+  arab: دَرَّاجَةٌ سَرِيعٌ
+  transliterasi: darrājah sarī‘
+  arti: Sepeda cepat
+- nomor: 303
+  kategori: transportasi
+  indonesia: Sepeda Motor (cepat)
+  arab: دَرَّاجَةٌ نَارِيَّةٌ سَرِيعٌ
+  transliterasi: darrājah nāriyyah sarī‘
+  arti: Sepeda Motor cepat
+- nomor: 304
+  kategori: transportasi
+  indonesia: Bus (cepat)
+  arab: حَافِلَةٌ سَرِيعٌ
+  transliterasi: ḥāfilah sarī‘
+  arti: Bus cepat
+- nomor: 305
+  kategori: transportasi
+  indonesia: Truk (cepat)
+  arab: شَاحِنَةٌ سَرِيعٌ
+  transliterasi: syāḥinah sarī‘
+  arti: Truk cepat
+- nomor: 306
+  kategori: transportasi
+  indonesia: Taksi (cepat)
+  arab: سَيَّارَةُ أُجْرَةٍ سَرِيعٌ
+  transliterasi: sayyārat ujrah sarī‘
+  arti: Taksi cepat
+- nomor: 307
+  kategori: transportasi
+  indonesia: Ambulans (cepat)
+  arab: سَيَّارَةُ إِسْعَافٍ سَرِيعٌ
+  transliterasi: sayyārat is‘āf sarī‘
+  arti: Ambulans cepat
+- nomor: 308
+  kategori: transportasi
+  indonesia: Mobil Polisi (cepat)
+  arab: سَيَّارَةُ الشُّرْطَةِ سَرِيعٌ
+  transliterasi: sayyārat asy-syurṭah sarī‘
+  arti: Mobil Polisi cepat
+- nomor: 309
+  kategori: transportasi
+  indonesia: Kereta Api (cepat)
+  arab: قِطَارٌ سَرِيعٌ
+  transliterasi: qiṭār sarī‘
+  arti: Kereta Api cepat
+- nomor: 310
+  kategori: transportasi
+  indonesia: Kereta Cepat (cepat)
+  arab: قِطَارٌ سَرِيعٌ سَرِيعٌ
+  transliterasi: qiṭār sarī‘ sarī‘
+  arti: Kereta Cepat cepat
+- nomor: 311
+  kategori: transportasi
+  indonesia: Pesawat (cepat)
+  arab: طَائِرَةٌ سَرِيعٌ
+  transliterasi: ṭā’irah sarī‘
+  arti: Pesawat cepat
+- nomor: 312
+  kategori: transportasi
+  indonesia: Helikopter (cepat)
+  arab: مِرْوَحِيَّةٌ سَرِيعٌ
+  transliterasi: mirwaḥiyyah sarī‘
+  arti: Helikopter cepat
+- nomor: 313
+  kategori: transportasi
+  indonesia: Balon Udara (cepat)
+  arab: مِنْطَادٌ سَرِيعٌ
+  transliterasi: minṭād sarī‘
+  arti: Balon Udara cepat
+- nomor: 314
+  kategori: transportasi
+  indonesia: Kapal (cepat)
+  arab: سَفِينَةٌ سَرِيعٌ
+  transliterasi: safīnah sarī‘
+  arti: Kapal cepat
+- nomor: 315
+  kategori: transportasi
+  indonesia: Perahu (cepat)
+  arab: قَارِبٌ سَرِيعٌ
+  transliterasi: qārib sarī‘
+  arti: Perahu cepat
+- nomor: 316
+  kategori: transportasi
+  indonesia: Kapal Feri (cepat)
+  arab: عَبَّارَةٌ سَرِيعٌ
+  transliterasi: ‘abbārah sarī‘
+  arti: Kapal Feri cepat
+- nomor: 317
+  kategori: transportasi
+  indonesia: Kapal Selam (cepat)
+  arab: غَوَّاصَةٌ سَرِيعٌ
+  transliterasi: ghawwāṣah sarī‘
+  arti: Kapal Selam cepat
+- nomor: 318
+  kategori: transportasi
+  indonesia: Kapal Layar (cepat)
+  arab: سَفِينَةٌ شِرَاعِيَّةٌ سَرِيعٌ
+  transliterasi: safīnah syirā‘iyyah sarī‘
+  arti: Kapal Layar cepat
+- nomor: 319
+  kategori: transportasi
+  indonesia: Skuter (cepat)
+  arab: دَرَّاجَةٌ صَغِيرَةٌ سَرِيعٌ
+  transliterasi: darrājah ṣaghīrah sarī‘
+  arti: Skuter cepat
+- nomor: 320
+  kategori: transportasi
+  indonesia: Becak (cepat)
+  arab: عَرَبَةٌ ذَاتُ ثَلَاثِ عَجَلَاتٍ سَرِيعٌ
+  transliterasi: ‘arabah dhāt thalāth ‘ajalāt sarī‘
+  arti: Becak cepat
+- nomor: 321
+  kategori: transportasi
+  indonesia: Delman (cepat)
+  arab: عَرَبَةٌ تَجُرُّهَا الْخَيْلُ سَرِيعٌ
+  transliterasi: ‘arabah tajurruhā al-khayl sarī‘
+  arti: Delman cepat
+- nomor: 322
+  kategori: transportasi
+  indonesia: Traktor (cepat)
+  arab: جَرَّارٌ سَرِيعٌ
+  transliterasi: jarrār sarī‘
+  arti: Traktor cepat
+- nomor: 323
+  kategori: transportasi
+  indonesia: Kapal Pesiar (cepat)
+  arab: سَفِينَةٌ سِيَاحِيَّةٌ سَرِيعٌ
+  transliterasi: safīnah siyāḥiyyah sarī‘
+  arti: Kapal Pesiar cepat
+- nomor: 324
+  kategori: transportasi
+  indonesia: Drone (cepat)
+  arab: طَائِرَةٌ مُسَيَّرَةٌ سَرِيعٌ
+  transliterasi: ṭā’irah musayyarah sarī‘
+  arti: Drone cepat
+- nomor: 325
+  kategori: transportasi
+  indonesia: Roket (cepat)
+  arab: صَارُوخٌ سَرِيعٌ
+  transliterasi: ṣārūkh sarī‘
+  arti: Roket cepat
+- nomor: 326
+  kategori: transportasi
+  indonesia: Mobil (besar)
+  arab: سَيَّارَةٌ كَبِيرٌ
+  transliterasi: sayyārah kabīr
+  arti: Mobil besar
+- nomor: 327
+  kategori: transportasi
+  indonesia: Sepeda (besar)
+  arab: دَرَّاجَةٌ كَبِيرٌ
+  transliterasi: darrājah kabīr
+  arti: Sepeda besar
+- nomor: 328
+  kategori: transportasi
+  indonesia: Sepeda Motor (besar)
+  arab: دَرَّاجَةٌ نَارِيَّةٌ كَبِيرٌ
+  transliterasi: darrājah nāriyyah kabīr
+  arti: Sepeda Motor besar
+- nomor: 329
+  kategori: transportasi
+  indonesia: Bus (besar)
+  arab: حَافِلَةٌ كَبِيرٌ
+  transliterasi: ḥāfilah kabīr
+  arti: Bus besar
+- nomor: 330
+  kategori: transportasi
+  indonesia: Truk (besar)
+  arab: شَاحِنَةٌ كَبِيرٌ
+  transliterasi: syāḥinah kabīr
+  arti: Truk besar
+- nomor: 331
+  kategori: transportasi
+  indonesia: Taksi (besar)
+  arab: سَيَّارَةُ أُجْرَةٍ كَبِيرٌ
+  transliterasi: sayyārat ujrah kabīr
+  arti: Taksi besar
+- nomor: 332
+  kategori: transportasi
+  indonesia: Ambulans (besar)
+  arab: سَيَّارَةُ إِسْعَافٍ كَبِيرٌ
+  transliterasi: sayyārat is‘āf kabīr
+  arti: Ambulans besar
+- nomor: 333
+  kategori: transportasi
+  indonesia: Mobil Polisi (besar)
+  arab: سَيَّارَةُ الشُّرْطَةِ كَبِيرٌ
+  transliterasi: sayyārat asy-syurṭah kabīr
+  arti: Mobil Polisi besar
+- nomor: 334
+  kategori: transportasi
+  indonesia: Kereta Api (besar)
+  arab: قِطَارٌ كَبِيرٌ
+  transliterasi: qiṭār kabīr
+  arti: Kereta Api besar
+- nomor: 335
+  kategori: transportasi
+  indonesia: Kereta Cepat (besar)
+  arab: قِطَارٌ سَرِيعٌ كَبِيرٌ
+  transliterasi: qiṭār sarī‘ kabīr
+  arti: Kereta Cepat besar
+- nomor: 336
+  kategori: transportasi
+  indonesia: Pesawat (besar)
+  arab: طَائِرَةٌ كَبِيرٌ
+  transliterasi: ṭā’irah kabīr
+  arti: Pesawat besar
+- nomor: 337
+  kategori: transportasi
+  indonesia: Helikopter (besar)
+  arab: مِرْوَحِيَّةٌ كَبِيرٌ
+  transliterasi: mirwaḥiyyah kabīr
+  arti: Helikopter besar
+- nomor: 338
+  kategori: transportasi
+  indonesia: Balon Udara (besar)
+  arab: مِنْطَادٌ كَبِيرٌ
+  transliterasi: minṭād kabīr
+  arti: Balon Udara besar
+- nomor: 339
+  kategori: transportasi
+  indonesia: Kapal (besar)
+  arab: سَفِينَةٌ كَبِيرٌ
+  transliterasi: safīnah kabīr
+  arti: Kapal besar
+- nomor: 340
+  kategori: transportasi
+  indonesia: Perahu (besar)
+  arab: قَارِبٌ كَبِيرٌ
+  transliterasi: qārib kabīr
+  arti: Perahu besar
+- nomor: 341
+  kategori: transportasi
+  indonesia: Kapal Feri (besar)
+  arab: عَبَّارَةٌ كَبِيرٌ
+  transliterasi: ‘abbārah kabīr
+  arti: Kapal Feri besar
+- nomor: 342
+  kategori: transportasi
+  indonesia: Kapal Selam (besar)
+  arab: غَوَّاصَةٌ كَبِيرٌ
+  transliterasi: ghawwāṣah kabīr
+  arti: Kapal Selam besar
+- nomor: 343
+  kategori: transportasi
+  indonesia: Kapal Layar (besar)
+  arab: سَفِينَةٌ شِرَاعِيَّةٌ كَبِيرٌ
+  transliterasi: safīnah syirā‘iyyah kabīr
+  arti: Kapal Layar besar
+- nomor: 344
+  kategori: transportasi
+  indonesia: Skuter (besar)
+  arab: دَرَّاجَةٌ صَغِيرَةٌ كَبِيرٌ
+  transliterasi: darrājah ṣaghīrah kabīr
+  arti: Skuter besar
+- nomor: 345
+  kategori: transportasi
+  indonesia: Becak (besar)
+  arab: عَرَبَةٌ ذَاتُ ثَلَاثِ عَجَلَاتٍ كَبِيرٌ
+  transliterasi: ‘arabah dhāt thalāth ‘ajalāt kabīr
+  arti: Becak besar
+- nomor: 346
+  kategori: transportasi
+  indonesia: Delman (besar)
+  arab: عَرَبَةٌ تَجُرُّهَا الْخَيْلُ كَبِيرٌ
+  transliterasi: ‘arabah tajurruhā al-khayl kabīr
+  arti: Delman besar
+- nomor: 347
+  kategori: transportasi
+  indonesia: Traktor (besar)
+  arab: جَرَّارٌ كَبِيرٌ
+  transliterasi: jarrār kabīr
+  arti: Traktor besar
+- nomor: 348
+  kategori: transportasi
+  indonesia: Kapal Pesiar (besar)
+  arab: سَفِينَةٌ سِيَاحِيَّةٌ كَبِيرٌ
+  transliterasi: safīnah siyāḥiyyah kabīr
+  arti: Kapal Pesiar besar
+- nomor: 349
+  kategori: transportasi
+  indonesia: Drone (besar)
+  arab: طَائِرَةٌ مُسَيَّرَةٌ كَبِيرٌ
+  transliterasi: ṭā’irah musayyarah kabīr
+  arti: Drone besar
+- nomor: 350
+  kategori: transportasi
+  indonesia: Roket (besar)
+  arab: صَارُوخٌ كَبِيرٌ
+  transliterasi: ṣārūkh kabīr
+  arti: Roket besar
+- nomor: 351
+  kategori: transportasi
+  indonesia: Mobil (kecil)
+  arab: سَيَّارَةٌ صَغِيرٌ
+  transliterasi: sayyārah ṣaghīr
+  arti: Mobil kecil
+- nomor: 352
+  kategori: transportasi
+  indonesia: Sepeda (kecil)
+  arab: دَرَّاجَةٌ صَغِيرٌ
+  transliterasi: darrājah ṣaghīr
+  arti: Sepeda kecil
+- nomor: 353
+  kategori: transportasi
+  indonesia: Sepeda Motor (kecil)
+  arab: دَرَّاجَةٌ نَارِيَّةٌ صَغِيرٌ
+  transliterasi: darrājah nāriyyah ṣaghīr
+  arti: Sepeda Motor kecil
+- nomor: 354
+  kategori: transportasi
+  indonesia: Bus (kecil)
+  arab: حَافِلَةٌ صَغِيرٌ
+  transliterasi: ḥāfilah ṣaghīr
+  arti: Bus kecil
+- nomor: 355
+  kategori: transportasi
+  indonesia: Truk (kecil)
+  arab: شَاحِنَةٌ صَغِيرٌ
+  transliterasi: syāḥinah ṣaghīr
+  arti: Truk kecil
+- nomor: 356
+  kategori: transportasi
+  indonesia: Taksi (kecil)
+  arab: سَيَّارَةُ أُجْرَةٍ صَغِيرٌ
+  transliterasi: sayyārat ujrah ṣaghīr
+  arti: Taksi kecil
+- nomor: 357
+  kategori: transportasi
+  indonesia: Ambulans (kecil)
+  arab: سَيَّارَةُ إِسْعَافٍ صَغِيرٌ
+  transliterasi: sayyārat is‘āf ṣaghīr
+  arti: Ambulans kecil
+- nomor: 358
+  kategori: transportasi
+  indonesia: Mobil Polisi (kecil)
+  arab: سَيَّارَةُ الشُّرْطَةِ صَغِيرٌ
+  transliterasi: sayyārat asy-syurṭah ṣaghīr
+  arti: Mobil Polisi kecil
+- nomor: 359
+  kategori: transportasi
+  indonesia: Kereta Api (kecil)
+  arab: قِطَارٌ صَغِيرٌ
+  transliterasi: qiṭār ṣaghīr
+  arti: Kereta Api kecil
+- nomor: 360
+  kategori: transportasi
+  indonesia: Kereta Cepat (kecil)
+  arab: قِطَارٌ سَرِيعٌ صَغِيرٌ
+  transliterasi: qiṭār sarī‘ ṣaghīr
+  arti: Kereta Cepat kecil
+- nomor: 361
+  kategori: transportasi
+  indonesia: Pesawat (kecil)
+  arab: طَائِرَةٌ صَغِيرٌ
+  transliterasi: ṭā’irah ṣaghīr
+  arti: Pesawat kecil
+- nomor: 362
+  kategori: transportasi
+  indonesia: Helikopter (kecil)
+  arab: مِرْوَحِيَّةٌ صَغِيرٌ
+  transliterasi: mirwaḥiyyah ṣaghīr
+  arti: Helikopter kecil
+- nomor: 363
+  kategori: transportasi
+  indonesia: Balon Udara (kecil)
+  arab: مِنْطَادٌ صَغِيرٌ
+  transliterasi: minṭād ṣaghīr
+  arti: Balon Udara kecil
+- nomor: 364
+  kategori: transportasi
+  indonesia: Kapal (kecil)
+  arab: سَفِينَةٌ صَغِيرٌ
+  transliterasi: safīnah ṣaghīr
+  arti: Kapal kecil
+- nomor: 365
+  kategori: transportasi
+  indonesia: Perahu (kecil)
+  arab: قَارِبٌ صَغِيرٌ
+  transliterasi: qārib ṣaghīr
+  arti: Perahu kecil
+- nomor: 366
+  kategori: transportasi
+  indonesia: Kapal Feri (kecil)
+  arab: عَبَّارَةٌ صَغِيرٌ
+  transliterasi: ‘abbārah ṣaghīr
+  arti: Kapal Feri kecil
+- nomor: 367
+  kategori: transportasi
+  indonesia: Kapal Selam (kecil)
+  arab: غَوَّاصَةٌ صَغِيرٌ
+  transliterasi: ghawwāṣah ṣaghīr
+  arti: Kapal Selam kecil
+- nomor: 368
+  kategori: transportasi
+  indonesia: Kapal Layar (kecil)
+  arab: سَفِينَةٌ شِرَاعِيَّةٌ صَغِيرٌ
+  transliterasi: safīnah syirā‘iyyah ṣaghīr
+  arti: Kapal Layar kecil
+- nomor: 369
+  kategori: transportasi
+  indonesia: Skuter (kecil)
+  arab: دَرَّاجَةٌ صَغِيرَةٌ صَغِيرٌ
+  transliterasi: darrājah ṣaghīrah ṣaghīr
+  arti: Skuter kecil
+- nomor: 370
+  kategori: transportasi
+  indonesia: Becak (kecil)
+  arab: عَرَبَةٌ ذَاتُ ثَلَاثِ عَجَلَاتٍ صَغِيرٌ
+  transliterasi: ‘arabah dhāt thalāth ‘ajalāt ṣaghīr
+  arti: Becak kecil
+- nomor: 371
+  kategori: transportasi
+  indonesia: Delman (kecil)
+  arab: عَرَبَةٌ تَجُرُّهَا الْخَيْلُ صَغِيرٌ
+  transliterasi: ‘arabah tajurruhā al-khayl ṣaghīr
+  arti: Delman kecil
+- nomor: 372
+  kategori: transportasi
+  indonesia: Traktor (kecil)
+  arab: جَرَّارٌ صَغِيرٌ
+  transliterasi: jarrār ṣaghīr
+  arti: Traktor kecil
+- nomor: 373
+  kategori: transportasi
+  indonesia: Kapal Pesiar (kecil)
+  arab: سَفِينَةٌ سِيَاحِيَّةٌ صَغِيرٌ
+  transliterasi: safīnah siyāḥiyyah ṣaghīr
+  arti: Kapal Pesiar kecil
+- nomor: 374
+  kategori: transportasi
+  indonesia: Drone (kecil)
+  arab: طَائِرَةٌ مُسَيَّرَةٌ صَغِيرٌ
+  transliterasi: ṭā’irah musayyarah ṣaghīr
+  arti: Drone kecil
+- nomor: 375
+  kategori: transportasi
+  indonesia: Roket (kecil)
+  arab: صَارُوخٌ صَغِيرٌ
+  transliterasi: ṣārūkh ṣaghīr
+  arti: Roket kecil
+- nomor: 376
+  kategori: tempat
+  indonesia: Sekolah
+  arab: مَدْرَسَةٌ
+  transliterasi: madrasah
+  arti: Sekolah
+- nomor: 377
+  kategori: tempat
+  indonesia: Universitas
+  arab: جَامِعَةٌ
+  transliterasi: jāmi‘ah
+  arti: Universitas
+- nomor: 378
+  kategori: tempat
+  indonesia: Perpustakaan
+  arab: مَكْتَبَةٌ
+  transliterasi: maktabah
+  arti: Perpustakaan
+- nomor: 379
+  kategori: tempat
+  indonesia: Rumah Sakit
+  arab: مُسْتَشْفًى
+  transliterasi: mustasyfā
+  arti: Rumah Sakit
+- nomor: 380
+  kategori: tempat
+  indonesia: Klinik
+  arab: عِيَادَةٌ
+  transliterasi: ‘iyādah
+  arti: Klinik
+- nomor: 381
+  kategori: tempat
+  indonesia: Apotek
+  arab: صَيْدَلِيَّةٌ
+  transliterasi: ṣaydaliyyah
+  arti: Apotek
+- nomor: 382
+  kategori: tempat
+  indonesia: Pasar
+  arab: سُوقٌ
+  transliterasi: sūq
+  arti: Pasar
+- nomor: 383
+  kategori: tempat
+  indonesia: Supermarket
+  arab: مَتْجَرٌ كَبِيرٌ
+  transliterasi: matjar kabīr
+  arti: Supermarket
+- nomor: 384
+  kategori: tempat
+  indonesia: Mal
+  arab: مَرْكَزٌ تِجَارِيٌّ
+  transliterasi: markaz tijāriyy
+  arti: Mal
+- nomor: 385
+  kategori: tempat
+  indonesia: Toko
+  arab: مَتْجَرٌ
+  transliterasi: matjar
+  arti: Toko
+- nomor: 386
+  kategori: tempat
+  indonesia: Bank
+  arab: مَصْرِفٌ
+  transliterasi: maṣrif
+  arti: Bank
+- nomor: 387
+  kategori: tempat
+  indonesia: Kantor Pos
+  arab: مَكْتَبُ الْبَرِيدِ
+  transliterasi: maktab al-barīd
+  arti: Kantor Pos
+- nomor: 388
+  kategori: tempat
+  indonesia: Kantor Polisi
+  arab: مَرْكَزُ الشُّرْطَةِ
+  transliterasi: markaz asy-syurṭah
+  arti: Kantor Polisi
+- nomor: 389
+  kategori: tempat
+  indonesia: Masjid
+  arab: مَسْجِدٌ
+  transliterasi: masjid
+  arti: Masjid
+- nomor: 390
+  kategori: tempat
+  indonesia: Museum
+  arab: مُتْحَفٌ
+  transliterasi: mutḥaf
+  arti: Museum
+- nomor: 391
+  kategori: tempat
+  indonesia: Teater
+  arab: مَسْرَحٌ
+  transliterasi: masraḥ
+  arti: Teater
+- nomor: 392
+  kategori: tempat
+  indonesia: Bioskop
+  arab: دَارُ السِّينَمَا
+  transliterasi: dār as-sīnimā
+  arti: Bioskop
+- nomor: 393
+  kategori: tempat
+  indonesia: Stadion
+  arab: مَلْعَبٌ
+  transliterasi: mal‘ab
+  arti: Stadion
+- nomor: 394
+  kategori: tempat
+  indonesia: Taman
+  arab: حَدِيقَةٌ
+  transliterasi: ḥadīqah
+  arti: Taman
+- nomor: 395
+  kategori: tempat
+  indonesia: Pantai
+  arab: شَاطِئٌ
+  transliterasi: syāṭi’
+  arti: Pantai
+- nomor: 396
+  kategori: tempat
+  indonesia: Pelabuhan
+  arab: مِينَاءٌ
+  transliterasi: mīnā’
+  arti: Pelabuhan
+- nomor: 397
+  kategori: tempat
+  indonesia: Bandara
+  arab: مَطَارٌ
+  transliterasi: maṭār
+  arti: Bandara
+- nomor: 398
+  kategori: tempat
+  indonesia: Stasiun Kereta
+  arab: مَحَطَّةُ الْقِطَارِ
+  transliterasi: maḥaṭṭat al-qiṭār
+  arti: Stasiun Kereta
+- nomor: 399
+  kategori: tempat
+  indonesia: Terminal Bus
+  arab: مَحَطَّةُ الْحَافِلَاتِ
+  transliterasi: maḥaṭṭat al-ḥāfilāt
+  arti: Terminal Bus
+- nomor: 400
+  kategori: tempat
+  indonesia: Hotel
+  arab: فُنْدُقٌ
+  transliterasi: funduq
+  arti: Hotel
+- nomor: 401
+  kategori: tempat
+  indonesia: Sekolah (umum)
+  arab: مَدْرَسَةٌ عَامٌّ
+  transliterasi: madrasah ‘āmm
+  arti: Sekolah umum
+- nomor: 402
+  kategori: tempat
+  indonesia: Universitas (umum)
+  arab: جَامِعَةٌ عَامٌّ
+  transliterasi: jāmi‘ah ‘āmm
+  arti: Universitas umum
+- nomor: 403
+  kategori: tempat
+  indonesia: Perpustakaan (umum)
+  arab: مَكْتَبَةٌ عَامٌّ
+  transliterasi: maktabah ‘āmm
+  arti: Perpustakaan umum
+- nomor: 404
+  kategori: tempat
+  indonesia: Rumah Sakit (umum)
+  arab: مُسْتَشْفًى عَامٌّ
+  transliterasi: mustasyfā ‘āmm
+  arti: Rumah Sakit umum
+- nomor: 405
+  kategori: tempat
+  indonesia: Klinik (umum)
+  arab: عِيَادَةٌ عَامٌّ
+  transliterasi: ‘iyādah ‘āmm
+  arti: Klinik umum
+- nomor: 406
+  kategori: tempat
+  indonesia: Apotek (umum)
+  arab: صَيْدَلِيَّةٌ عَامٌّ
+  transliterasi: ṣaydaliyyah ‘āmm
+  arti: Apotek umum
+- nomor: 407
+  kategori: tempat
+  indonesia: Pasar (umum)
+  arab: سُوقٌ عَامٌّ
+  transliterasi: sūq ‘āmm
+  arti: Pasar umum
+- nomor: 408
+  kategori: tempat
+  indonesia: Supermarket (umum)
+  arab: مَتْجَرٌ كَبِيرٌ عَامٌّ
+  transliterasi: matjar kabīr ‘āmm
+  arti: Supermarket umum
+- nomor: 409
+  kategori: tempat
+  indonesia: Mal (umum)
+  arab: مَرْكَزٌ تِجَارِيٌّ عَامٌّ
+  transliterasi: markaz tijāriyy ‘āmm
+  arti: Mal umum
+- nomor: 410
+  kategori: tempat
+  indonesia: Toko (umum)
+  arab: مَتْجَرٌ عَامٌّ
+  transliterasi: matjar ‘āmm
+  arti: Toko umum
+- nomor: 411
+  kategori: tempat
+  indonesia: Bank (umum)
+  arab: مَصْرِفٌ عَامٌّ
+  transliterasi: maṣrif ‘āmm
+  arti: Bank umum
+- nomor: 412
+  kategori: tempat
+  indonesia: Kantor Pos (umum)
+  arab: مَكْتَبُ الْبَرِيدِ عَامٌّ
+  transliterasi: maktab al-barīd ‘āmm
+  arti: Kantor Pos umum
+- nomor: 413
+  kategori: tempat
+  indonesia: Kantor Polisi (umum)
+  arab: مَرْكَزُ الشُّرْطَةِ عَامٌّ
+  transliterasi: markaz asy-syurṭah ‘āmm
+  arti: Kantor Polisi umum
+- nomor: 414
+  kategori: tempat
+  indonesia: Masjid (umum)
+  arab: مَسْجِدٌ عَامٌّ
+  transliterasi: masjid ‘āmm
+  arti: Masjid umum
+- nomor: 415
+  kategori: tempat
+  indonesia: Museum (umum)
+  arab: مُتْحَفٌ عَامٌّ
+  transliterasi: mutḥaf ‘āmm
+  arti: Museum umum
+- nomor: 416
+  kategori: tempat
+  indonesia: Teater (umum)
+  arab: مَسْرَحٌ عَامٌّ
+  transliterasi: masraḥ ‘āmm
+  arti: Teater umum
+- nomor: 417
+  kategori: tempat
+  indonesia: Bioskop (umum)
+  arab: دَارُ السِّينَمَا عَامٌّ
+  transliterasi: dār as-sīnimā ‘āmm
+  arti: Bioskop umum
+- nomor: 418
+  kategori: tempat
+  indonesia: Stadion (umum)
+  arab: مَلْعَبٌ عَامٌّ
+  transliterasi: mal‘ab ‘āmm
+  arti: Stadion umum
+- nomor: 419
+  kategori: tempat
+  indonesia: Taman (umum)
+  arab: حَدِيقَةٌ عَامٌّ
+  transliterasi: ḥadīqah ‘āmm
+  arti: Taman umum
+- nomor: 420
+  kategori: tempat
+  indonesia: Pantai (umum)
+  arab: شَاطِئٌ عَامٌّ
+  transliterasi: syāṭi’ ‘āmm
+  arti: Pantai umum
+- nomor: 421
+  kategori: tempat
+  indonesia: Pelabuhan (umum)
+  arab: مِينَاءٌ عَامٌّ
+  transliterasi: mīnā’ ‘āmm
+  arti: Pelabuhan umum
+- nomor: 422
+  kategori: tempat
+  indonesia: Bandara (umum)
+  arab: مَطَارٌ عَامٌّ
+  transliterasi: maṭār ‘āmm
+  arti: Bandara umum
+- nomor: 423
+  kategori: tempat
+  indonesia: Stasiun Kereta (umum)
+  arab: مَحَطَّةُ الْقِطَارِ عَامٌّ
+  transliterasi: maḥaṭṭat al-qiṭār ‘āmm
+  arti: Stasiun Kereta umum
+- nomor: 424
+  kategori: tempat
+  indonesia: Terminal Bus (umum)
+  arab: مَحَطَّةُ الْحَافِلَاتِ عَامٌّ
+  transliterasi: maḥaṭṭat al-ḥāfilāt ‘āmm
+  arti: Terminal Bus umum
+- nomor: 425
+  kategori: tempat
+  indonesia: Hotel (umum)
+  arab: فُنْدُقٌ عَامٌّ
+  transliterasi: funduq ‘āmm
+  arti: Hotel umum
+- nomor: 426
+  kategori: tempat
+  indonesia: Sekolah (besar)
+  arab: مَدْرَسَةٌ كَبِيرٌ
+  transliterasi: madrasah kabīr
+  arti: Sekolah besar
+- nomor: 427
+  kategori: tempat
+  indonesia: Universitas (besar)
+  arab: جَامِعَةٌ كَبِيرٌ
+  transliterasi: jāmi‘ah kabīr
+  arti: Universitas besar
+- nomor: 428
+  kategori: tempat
+  indonesia: Perpustakaan (besar)
+  arab: مَكْتَبَةٌ كَبِيرٌ
+  transliterasi: maktabah kabīr
+  arti: Perpustakaan besar
+- nomor: 429
+  kategori: tempat
+  indonesia: Rumah Sakit (besar)
+  arab: مُسْتَشْفًى كَبِيرٌ
+  transliterasi: mustasyfā kabīr
+  arti: Rumah Sakit besar
+- nomor: 430
+  kategori: tempat
+  indonesia: Klinik (besar)
+  arab: عِيَادَةٌ كَبِيرٌ
+  transliterasi: ‘iyādah kabīr
+  arti: Klinik besar
+- nomor: 431
+  kategori: tempat
+  indonesia: Apotek (besar)
+  arab: صَيْدَلِيَّةٌ كَبِيرٌ
+  transliterasi: ṣaydaliyyah kabīr
+  arti: Apotek besar
+- nomor: 432
+  kategori: tempat
+  indonesia: Pasar (besar)
+  arab: سُوقٌ كَبِيرٌ
+  transliterasi: sūq kabīr
+  arti: Pasar besar
+- nomor: 433
+  kategori: tempat
+  indonesia: Supermarket (besar)
+  arab: مَتْجَرٌ كَبِيرٌ كَبِيرٌ
+  transliterasi: matjar kabīr kabīr
+  arti: Supermarket besar
+- nomor: 434
+  kategori: tempat
+  indonesia: Mal (besar)
+  arab: مَرْكَزٌ تِجَارِيٌّ كَبِيرٌ
+  transliterasi: markaz tijāriyy kabīr
+  arti: Mal besar
+- nomor: 435
+  kategori: tempat
+  indonesia: Toko (besar)
+  arab: مَتْجَرٌ كَبِيرٌ
+  transliterasi: matjar kabīr
+  arti: Toko besar
+- nomor: 436
+  kategori: tempat
+  indonesia: Bank (besar)
+  arab: مَصْرِفٌ كَبِيرٌ
+  transliterasi: maṣrif kabīr
+  arti: Bank besar
+- nomor: 437
+  kategori: tempat
+  indonesia: Kantor Pos (besar)
+  arab: مَكْتَبُ الْبَرِيدِ كَبِيرٌ
+  transliterasi: maktab al-barīd kabīr
+  arti: Kantor Pos besar
+- nomor: 438
+  kategori: tempat
+  indonesia: Kantor Polisi (besar)
+  arab: مَرْكَزُ الشُّرْطَةِ كَبِيرٌ
+  transliterasi: markaz asy-syurṭah kabīr
+  arti: Kantor Polisi besar
+- nomor: 439
+  kategori: tempat
+  indonesia: Masjid (besar)
+  arab: مَسْجِدٌ كَبِيرٌ
+  transliterasi: masjid kabīr
+  arti: Masjid besar
+- nomor: 440
+  kategori: tempat
+  indonesia: Museum (besar)
+  arab: مُتْحَفٌ كَبِيرٌ
+  transliterasi: mutḥaf kabīr
+  arti: Museum besar
+- nomor: 441
+  kategori: tempat
+  indonesia: Teater (besar)
+  arab: مَسْرَحٌ كَبِيرٌ
+  transliterasi: masraḥ kabīr
+  arti: Teater besar
+- nomor: 442
+  kategori: tempat
+  indonesia: Bioskop (besar)
+  arab: دَارُ السِّينَمَا كَبِيرٌ
+  transliterasi: dār as-sīnimā kabīr
+  arti: Bioskop besar
+- nomor: 443
+  kategori: tempat
+  indonesia: Stadion (besar)
+  arab: مَلْعَبٌ كَبِيرٌ
+  transliterasi: mal‘ab kabīr
+  arti: Stadion besar
+- nomor: 444
+  kategori: tempat
+  indonesia: Taman (besar)
+  arab: حَدِيقَةٌ كَبِيرٌ
+  transliterasi: ḥadīqah kabīr
+  arti: Taman besar
+- nomor: 445
+  kategori: tempat
+  indonesia: Pantai (besar)
+  arab: شَاطِئٌ كَبِيرٌ
+  transliterasi: syāṭi’ kabīr
+  arti: Pantai besar
+- nomor: 446
+  kategori: tempat
+  indonesia: Pelabuhan (besar)
+  arab: مِينَاءٌ كَبِيرٌ
+  transliterasi: mīnā’ kabīr
+  arti: Pelabuhan besar
+- nomor: 447
+  kategori: tempat
+  indonesia: Bandara (besar)
+  arab: مَطَارٌ كَبِيرٌ
+  transliterasi: maṭār kabīr
+  arti: Bandara besar
+- nomor: 448
+  kategori: tempat
+  indonesia: Stasiun Kereta (besar)
+  arab: مَحَطَّةُ الْقِطَارِ كَبِيرٌ
+  transliterasi: maḥaṭṭat al-qiṭār kabīr
+  arti: Stasiun Kereta besar
+- nomor: 449
+  kategori: tempat
+  indonesia: Terminal Bus (besar)
+  arab: مَحَطَّةُ الْحَافِلَاتِ كَبِيرٌ
+  transliterasi: maḥaṭṭat al-ḥāfilāt kabīr
+  arti: Terminal Bus besar
+- nomor: 450
+  kategori: tempat
+  indonesia: Hotel (besar)
+  arab: فُنْدُقٌ كَبِيرٌ
+  transliterasi: funduq kabīr
+  arti: Hotel besar
+- nomor: 451
+  kategori: tempat
+  indonesia: Sekolah (kecil)
+  arab: مَدْرَسَةٌ صَغِيرٌ
+  transliterasi: madrasah ṣaghīr
+  arti: Sekolah kecil
+- nomor: 452
+  kategori: tempat
+  indonesia: Universitas (kecil)
+  arab: جَامِعَةٌ صَغِيرٌ
+  transliterasi: jāmi‘ah ṣaghīr
+  arti: Universitas kecil
+- nomor: 453
+  kategori: tempat
+  indonesia: Perpustakaan (kecil)
+  arab: مَكْتَبَةٌ صَغِيرٌ
+  transliterasi: maktabah ṣaghīr
+  arti: Perpustakaan kecil
+- nomor: 454
+  kategori: tempat
+  indonesia: Rumah Sakit (kecil)
+  arab: مُسْتَشْفًى صَغِيرٌ
+  transliterasi: mustasyfā ṣaghīr
+  arti: Rumah Sakit kecil
+- nomor: 455
+  kategori: tempat
+  indonesia: Klinik (kecil)
+  arab: عِيَادَةٌ صَغِيرٌ
+  transliterasi: ‘iyādah ṣaghīr
+  arti: Klinik kecil
+- nomor: 456
+  kategori: tempat
+  indonesia: Apotek (kecil)
+  arab: صَيْدَلِيَّةٌ صَغِيرٌ
+  transliterasi: ṣaydaliyyah ṣaghīr
+  arti: Apotek kecil
+- nomor: 457
+  kategori: tempat
+  indonesia: Pasar (kecil)
+  arab: سُوقٌ صَغِيرٌ
+  transliterasi: sūq ṣaghīr
+  arti: Pasar kecil
+- nomor: 458
+  kategori: tempat
+  indonesia: Supermarket (kecil)
+  arab: مَتْجَرٌ كَبِيرٌ صَغِيرٌ
+  transliterasi: matjar kabīr ṣaghīr
+  arti: Supermarket kecil
+- nomor: 459
+  kategori: tempat
+  indonesia: Mal (kecil)
+  arab: مَرْكَزٌ تِجَارِيٌّ صَغِيرٌ
+  transliterasi: markaz tijāriyy ṣaghīr
+  arti: Mal kecil
+- nomor: 460
+  kategori: tempat
+  indonesia: Toko (kecil)
+  arab: مَتْجَرٌ صَغِيرٌ
+  transliterasi: matjar ṣaghīr
+  arti: Toko kecil
+- nomor: 461
+  kategori: tempat
+  indonesia: Bank (kecil)
+  arab: مَصْرِفٌ صَغِيرٌ
+  transliterasi: maṣrif ṣaghīr
+  arti: Bank kecil
+- nomor: 462
+  kategori: tempat
+  indonesia: Kantor Pos (kecil)
+  arab: مَكْتَبُ الْبَرِيدِ صَغِيرٌ
+  transliterasi: maktab al-barīd ṣaghīr
+  arti: Kantor Pos kecil
+- nomor: 463
+  kategori: tempat
+  indonesia: Kantor Polisi (kecil)
+  arab: مَرْكَزُ الشُّرْطَةِ صَغِيرٌ
+  transliterasi: markaz asy-syurṭah ṣaghīr
+  arti: Kantor Polisi kecil
+- nomor: 464
+  kategori: tempat
+  indonesia: Masjid (kecil)
+  arab: مَسْجِدٌ صَغِيرٌ
+  transliterasi: masjid ṣaghīr
+  arti: Masjid kecil
+- nomor: 465
+  kategori: tempat
+  indonesia: Museum (kecil)
+  arab: مُتْحَفٌ صَغِيرٌ
+  transliterasi: mutḥaf ṣaghīr
+  arti: Museum kecil
+- nomor: 466
+  kategori: tempat
+  indonesia: Teater (kecil)
+  arab: مَسْرَحٌ صَغِيرٌ
+  transliterasi: masraḥ ṣaghīr
+  arti: Teater kecil
+- nomor: 467
+  kategori: tempat
+  indonesia: Bioskop (kecil)
+  arab: دَارُ السِّينَمَا صَغِيرٌ
+  transliterasi: dār as-sīnimā ṣaghīr
+  arti: Bioskop kecil
+- nomor: 468
+  kategori: tempat
+  indonesia: Stadion (kecil)
+  arab: مَلْعَبٌ صَغِيرٌ
+  transliterasi: mal‘ab ṣaghīr
+  arti: Stadion kecil
+- nomor: 469
+  kategori: tempat
+  indonesia: Taman (kecil)
+  arab: حَدِيقَةٌ صَغِيرٌ
+  transliterasi: ḥadīqah ṣaghīr
+  arti: Taman kecil
+- nomor: 470
+  kategori: tempat
+  indonesia: Pantai (kecil)
+  arab: شَاطِئٌ صَغِيرٌ
+  transliterasi: syāṭi’ ṣaghīr
+  arti: Pantai kecil
+- nomor: 471
+  kategori: tempat
+  indonesia: Pelabuhan (kecil)
+  arab: مِينَاءٌ صَغِيرٌ
+  transliterasi: mīnā’ ṣaghīr
+  arti: Pelabuhan kecil
+- nomor: 472
+  kategori: tempat
+  indonesia: Bandara (kecil)
+  arab: مَطَارٌ صَغِيرٌ
+  transliterasi: maṭār ṣaghīr
+  arti: Bandara kecil
+- nomor: 473
+  kategori: tempat
+  indonesia: Stasiun Kereta (kecil)
+  arab: مَحَطَّةُ الْقِطَارِ صَغِيرٌ
+  transliterasi: maḥaṭṭat al-qiṭār ṣaghīr
+  arti: Stasiun Kereta kecil
+- nomor: 474
+  kategori: tempat
+  indonesia: Terminal Bus (kecil)
+  arab: مَحَطَّةُ الْحَافِلَاتِ صَغِيرٌ
+  transliterasi: maḥaṭṭat al-ḥāfilāt ṣaghīr
+  arti: Terminal Bus kecil
+- nomor: 475
+  kategori: tempat
+  indonesia: Hotel (kecil)
+  arab: فُنْدُقٌ صَغِيرٌ
+  transliterasi: funduq ṣaghīr
+  arti: Hotel kecil
+- nomor: 476
+  kategori: tempat
+  indonesia: Sekolah (baru)
+  arab: مَدْرَسَةٌ جَدِيدٌ
+  transliterasi: madrasah jadīd
+  arti: Sekolah baru
+- nomor: 477
+  kategori: tempat
+  indonesia: Universitas (baru)
+  arab: جَامِعَةٌ جَدِيدٌ
+  transliterasi: jāmi‘ah jadīd
+  arti: Universitas baru
+- nomor: 478
+  kategori: tempat
+  indonesia: Perpustakaan (baru)
+  arab: مَكْتَبَةٌ جَدِيدٌ
+  transliterasi: maktabah jadīd
+  arti: Perpustakaan baru
+- nomor: 479
+  kategori: tempat
+  indonesia: Rumah Sakit (baru)
+  arab: مُسْتَشْفًى جَدِيدٌ
+  transliterasi: mustasyfā jadīd
+  arti: Rumah Sakit baru
+- nomor: 480
+  kategori: tempat
+  indonesia: Klinik (baru)
+  arab: عِيَادَةٌ جَدِيدٌ
+  transliterasi: ‘iyādah jadīd
+  arti: Klinik baru
+- nomor: 481
+  kategori: tempat
+  indonesia: Apotek (baru)
+  arab: صَيْدَلِيَّةٌ جَدِيدٌ
+  transliterasi: ṣaydaliyyah jadīd
+  arti: Apotek baru
+- nomor: 482
+  kategori: tempat
+  indonesia: Pasar (baru)
+  arab: سُوقٌ جَدِيدٌ
+  transliterasi: sūq jadīd
+  arti: Pasar baru
+- nomor: 483
+  kategori: tempat
+  indonesia: Supermarket (baru)
+  arab: مَتْجَرٌ كَبِيرٌ جَدِيدٌ
+  transliterasi: matjar kabīr jadīd
+  arti: Supermarket baru
+- nomor: 484
+  kategori: tempat
+  indonesia: Mal (baru)
+  arab: مَرْكَزٌ تِجَارِيٌّ جَدِيدٌ
+  transliterasi: markaz tijāriyy jadīd
+  arti: Mal baru
+- nomor: 485
+  kategori: tempat
+  indonesia: Toko (baru)
+  arab: مَتْجَرٌ جَدِيدٌ
+  transliterasi: matjar jadīd
+  arti: Toko baru
+- nomor: 486
+  kategori: tempat
+  indonesia: Bank (baru)
+  arab: مَصْرِفٌ جَدِيدٌ
+  transliterasi: maṣrif jadīd
+  arti: Bank baru
+- nomor: 487
+  kategori: tempat
+  indonesia: Kantor Pos (baru)
+  arab: مَكْتَبُ الْبَرِيدِ جَدِيدٌ
+  transliterasi: maktab al-barīd jadīd
+  arti: Kantor Pos baru
+- nomor: 488
+  kategori: tempat
+  indonesia: Kantor Polisi (baru)
+  arab: مَرْكَزُ الشُّرْطَةِ جَدِيدٌ
+  transliterasi: markaz asy-syurṭah jadīd
+  arti: Kantor Polisi baru
+- nomor: 489
+  kategori: tempat
+  indonesia: Masjid (baru)
+  arab: مَسْجِدٌ جَدِيدٌ
+  transliterasi: masjid jadīd
+  arti: Masjid baru
+- nomor: 490
+  kategori: tempat
+  indonesia: Museum (baru)
+  arab: مُتْحَفٌ جَدِيدٌ
+  transliterasi: mutḥaf jadīd
+  arti: Museum baru
+- nomor: 491
+  kategori: tempat
+  indonesia: Teater (baru)
+  arab: مَسْرَحٌ جَدِيدٌ
+  transliterasi: masraḥ jadīd
+  arti: Teater baru
+- nomor: 492
+  kategori: tempat
+  indonesia: Bioskop (baru)
+  arab: دَارُ السِّينَمَا جَدِيدٌ
+  transliterasi: dār as-sīnimā jadīd
+  arti: Bioskop baru
+- nomor: 493
+  kategori: tempat
+  indonesia: Stadion (baru)
+  arab: مَلْعَبٌ جَدِيدٌ
+  transliterasi: mal‘ab jadīd
+  arti: Stadion baru
+- nomor: 494
+  kategori: tempat
+  indonesia: Taman (baru)
+  arab: حَدِيقَةٌ جَدِيدٌ
+  transliterasi: ḥadīqah jadīd
+  arti: Taman baru
+- nomor: 495
+  kategori: tempat
+  indonesia: Pantai (baru)
+  arab: شَاطِئٌ جَدِيدٌ
+  transliterasi: syāṭi’ jadīd
+  arti: Pantai baru
+- nomor: 496
+  kategori: tempat
+  indonesia: Pelabuhan (baru)
+  arab: مِينَاءٌ جَدِيدٌ
+  transliterasi: mīnā’ jadīd
+  arti: Pelabuhan baru
+- nomor: 497
+  kategori: tempat
+  indonesia: Bandara (baru)
+  arab: مَطَارٌ جَدِيدٌ
+  transliterasi: maṭār jadīd
+  arti: Bandara baru
+- nomor: 498
+  kategori: tempat
+  indonesia: Stasiun Kereta (baru)
+  arab: مَحَطَّةُ الْقِطَارِ جَدِيدٌ
+  transliterasi: maḥaṭṭat al-qiṭār jadīd
+  arti: Stasiun Kereta baru
+- nomor: 499
+  kategori: tempat
+  indonesia: Terminal Bus (baru)
+  arab: مَحَطَّةُ الْحَافِلَاتِ جَدِيدٌ
+  transliterasi: maḥaṭṭat al-ḥāfilāt jadīd
+  arti: Terminal Bus baru
+- nomor: 500
+  kategori: tempat
+  indonesia: Hotel (baru)
+  arab: فُنْدُقٌ جَدِيدٌ
+  transliterasi: funduq jadīd
+  arti: Hotel baru
